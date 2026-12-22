@@ -27,7 +27,7 @@ jobs:
     if: github.event.repository.private == true
     name: ${{ matrix.target == 'macos' && 'Mac universal' || 'Windows x64 and offline HTML' }}
     timeout-minutes: 45
-    runs-on: ${{ matrix.target == 'macos' && 'macos-latest' || 'windows-2025' }}
+    runs-on: ${{ matrix.target == 'macos' && 'macos-15-intel' || 'windows-2025' }}
     strategy:
       fail-fast: false
       matrix:
