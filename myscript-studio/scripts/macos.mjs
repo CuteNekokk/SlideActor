@@ -40,7 +40,9 @@ fs.mkdirSync(path.dirname(icon),{recursive:true})
 fs.copyFileSync(path.join(root,'icons/SlideActor.icns'),icon)
 run('xcrun',['lipo','-create',...sources,'-output',exe])
 fs.chmodSync(exe,0o755)
-run('xcrun',['lipo','-verify_arch','arm64','x86_64',exe])
+// Apple lipo treats every argument after -verify_arch as an architecture.
+run('xcrun',['lipo',exe,'-verify_arch','arm64','x86_64'])
+run('xcrun',['lipo',exe,'-archs'])
 
 const info={
   CFBundleDisplayName:'SlideActor',CFBundleName:'SlideActor',CFBundleExecutable:'SlideActor',
