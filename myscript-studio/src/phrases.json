@@ -1,0 +1,3766 @@
+{
+  "version": 1,
+  "sourceLanguage": "zh-Hans",
+  "targetLanguage": "en",
+  "groups": [
+    {
+      "id": "opening",
+      "zh": "开场",
+      "keywords": [
+        "开头",
+        "开场白",
+        "开始",
+        "破冰",
+        "问好",
+        "引入主题",
+        "opening"
+      ],
+      "entries": [
+        {
+          "id": "opening-01",
+          "en": "Today I'd like to talk about",
+          "zh": "今天我想谈谈…",
+          "usage": "直接点题，接主题",
+          "example": "Today I'd like to talk about how students choose where to study.",
+          "exampleZh": "今天我想谈谈学生如何选择自习地点。",
+          "keywords": [
+            "今天",
+            "介绍主题",
+            "主题"
+          ]
+        },
+        {
+          "id": "opening-02",
+          "en": "We're here to explore",
+          "zh": "我们今天一起探讨…",
+          "usage": "小组开场，接话题或问题",
+          "example": "We're here to explore why some campus spaces sit empty.",
+          "exampleZh": "我们今天一起探讨为什么校园里有些空间一直空着。",
+          "keywords": [
+            "小组开场",
+            "探讨"
+          ]
+        },
+        {
+          "id": "opening-03",
+          "en": "Let me start with a question.",
+          "zh": "我先问大家一个问题。",
+          "usage": "用提问开场",
+          "example": "Let me start with a question. Where did you last study for an exam?",
+          "exampleZh": "我先问大家一个问题。你们上次备考是在哪里复习的？",
+          "keywords": [
+            "提问开场",
+            "开场提问"
+          ]
+        },
+        {
+          "id": "opening-04",
+          "en": "Picture this.",
+          "zh": "想象一下这个场景。",
+          "usage": "讲故事前请听众想象",
+          "example": "Picture this. It's eight in the morning and every seat is taken.",
+          "exampleZh": "想象一下这个场景。早上八点，座位就已经全满了。",
+          "keywords": [
+            "设想",
+            "想象",
+            "故事"
+          ]
+        },
+        {
+          "id": "opening-05",
+          "en": "Before we begin,",
+          "zh": "开始之前，…",
+          "usage": "先做简短铺垫",
+          "example": "Before we begin, think about your last group project.",
+          "exampleZh": "开始之前，请想一想你上一次做小组作业的经历。",
+          "keywords": [
+            "开始之前"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outline",
+      "zh": "提纲",
+      "keywords": [
+        "大纲",
+        "概览",
+        "目录",
+        "结构",
+        "预告",
+        "流程",
+        "今天要讲",
+        "安排",
+        "outline",
+        "agenda"
+      ],
+      "entries": [
+        {
+          "id": "outline-01",
+          "en": "Here's what we'll cover.",
+          "zh": "我们会讲以下内容。",
+          "usage": "引出提纲",
+          "example": "Here's what we'll cover. We'll look at the problem, the evidence and our proposal.",
+          "exampleZh": "我们会讲以下内容。先看问题和证据，再介绍我们的方案。",
+          "keywords": [
+            "内容"
+          ]
+        },
+        {
+          "id": "outline-02",
+          "en": "We've split our talk into",
+          "zh": "这次演讲分为…",
+          "usage": "接数量和部分",
+          "example": "We've split our talk into three short sections.",
+          "exampleZh": "这次演讲分为三个简短的部分。",
+          "keywords": [
+            "分为",
+            "三个部分",
+            "分成"
+          ]
+        },
+        {
+          "id": "outline-03",
+          "en": "I'll start by",
+          "zh": "我会先…",
+          "usage": "后接动词的 -ing 形式",
+          "example": "I'll start by explaining how the system works.",
+          "exampleZh": "我会先解释这个系统如何运作。",
+          "keywords": [
+            "我先",
+            "首先"
+          ]
+        },
+        {
+          "id": "outline-04",
+          "en": "Then we'll look at",
+          "zh": "然后我们会看…",
+          "usage": "预告下一部分",
+          "example": "Then we'll look at what happened during the trial.",
+          "exampleZh": "然后我们会看试行期间发生了什么。",
+          "keywords": [
+            "然后",
+            "接下来"
+          ]
+        },
+        {
+          "id": "outline-05",
+          "en": "We'll finish by",
+          "zh": "最后我们会…",
+          "usage": "预告结尾，接动词的 -ing 形式",
+          "example": "We'll finish by sharing two practical suggestions.",
+          "exampleZh": "最后我们会分享两条实用建议。",
+          "keywords": [
+            "最后",
+            "安排"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "zh": "背景",
+      "keywords": [
+        "上下文",
+        "介绍背景",
+        "补充背景",
+        "交代背景",
+        "引出背景",
+        "前情",
+        "背景介绍",
+        "提出上下文",
+        "context"
+      ],
+      "entries": [
+        {
+          "id": "context-01",
+          "en": "To give you some context,",
+          "zh": "先交代一下背景，…",
+          "usage": "接有关时间、地点或人群的说明",
+          "example": "To give you some context, we ran this survey during exam week.",
+          "exampleZh": "先交代一下背景，我们是在考试周做这项调查的。",
+          "keywords": [
+            "背景信息"
+          ]
+        },
+        {
+          "id": "context-02",
+          "en": "A little background first.",
+          "zh": "先简单介绍一下背景。",
+          "usage": "停一句再补背景",
+          "example": "A little background first. Our library used to close at six.",
+          "exampleZh": "先简单介绍一下背景。以前图书馆六点就关门。",
+          "keywords": [
+            "背景知识"
+          ]
+        },
+        {
+          "id": "context-03",
+          "en": "Before we get into the results,",
+          "zh": "在讲结果之前，…",
+          "usage": "先铺垫再讲结果",
+          "example": "Before we get into the results, let me explain how we collected the data.",
+          "exampleZh": "在讲结果之前，我先解释一下数据是怎么收集的。",
+          "keywords": [
+            "结果之前",
+            "铺垫"
+          ]
+        },
+        {
+          "id": "context-04",
+          "en": "It helps to know that",
+          "zh": "有一点值得先了解，…",
+          "usage": "补充关键信息",
+          "example": "It helps to know that most participants lived on campus.",
+          "exampleZh": "有一点值得先了解，大多数参与者都住在校内。",
+          "keywords": [
+            "补充背景"
+          ]
+        },
+        {
+          "id": "context-05",
+          "en": "To put this in perspective,",
+          "zh": "给大家一个参照，…",
+          "usage": "用另一组数字帮助理解",
+          "example": "To put this in perspective, that's twice as many as last year.",
+          "exampleZh": "给大家一个参照，这个数量是去年的两倍。",
+          "keywords": [
+            "参照"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "zh": "研究目的",
+      "keywords": [
+        "目的",
+        "目标",
+        "研究目标",
+        "我们想",
+        "研究动机",
+        "学术目的",
+        "aim"
+      ],
+      "entries": [
+        {
+          "id": "purpose-01",
+          "en": "What we wanted to understand was",
+          "zh": "我们想弄清的是…",
+          "usage": "引出研究动机，接间接问句",
+          "example": "What we wanted to understand was why students left the library so early.",
+          "exampleZh": "我们想弄清的是学生为什么那么早就离开了图书馆。",
+          "keywords": [
+            "研究问题"
+          ]
+        },
+        {
+          "id": "purpose-02",
+          "en": "Our goal was to",
+          "zh": "我们的目标是…",
+          "usage": "接动词原形",
+          "example": "Our goal was to make booking a room easier.",
+          "exampleZh": "我们的目标是让预约房间更方便。",
+          "keywords": [
+            "目的是"
+          ]
+        },
+        {
+          "id": "purpose-03",
+          "en": "We set out to",
+          "zh": "我们一开始的目标是…",
+          "usage": "说明最初目的，接动词原形",
+          "example": "We set out to compare two ways of giving feedback.",
+          "exampleZh": "我们一开始打算比较两种反馈方式。",
+          "keywords": [
+            "初衷"
+          ]
+        },
+        {
+          "id": "purpose-04",
+          "en": "In this project, we focused on",
+          "zh": "这个项目重点研究了…",
+          "usage": "交代研究范围",
+          "example": "In this project, we focused on the experience of first-year students.",
+          "exampleZh": "这个项目重点研究了大一学生的体验。",
+          "keywords": [
+            "范围",
+            "研究重点",
+            "聚焦"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "zh": "首先",
+      "keywords": [
+        "第一",
+        "第一点",
+        "首先是",
+        "先说",
+        "第一条",
+        "第一项",
+        "列举",
+        "第一个",
+        "先来",
+        "first"
+      ],
+      "entries": [
+        {
+          "id": "first-01",
+          "en": "First,",
+          "zh": "首先，…",
+          "usage": "直接列点，接完整句",
+          "example": "First, most students studied alone.",
+          "exampleZh": "首先，大多数学生都是一个人学习的。",
+          "keywords": [],
+          "pair": "count"
+        },
+        {
+          "id": "first-02",
+          "en": "To begin with,",
+          "zh": "首先，…",
+          "usage": "语气自然，接完整句",
+          "example": "To begin with, we asked students where they studied.",
+          "exampleZh": "首先，我们问了学生平时在哪里学习。",
+          "keywords": [],
+          "pair": "begin"
+        },
+        {
+          "id": "first-03",
+          "en": "Let's start with",
+          "zh": "我们先从…说起",
+          "usage": "接话题或间接问句",
+          "example": "Let's start with where students chose to study.",
+          "exampleZh": "我们先从学生选择在哪里学习说起。",
+          "keywords": [
+            "先来看",
+            "先看"
+          ],
+          "pair": "topic"
+        },
+        {
+          "id": "first-04",
+          "en": "The first thing we noticed was that",
+          "zh": "我们首先注意到的是…",
+          "usage": "报告第一项发现",
+          "example": "The first thing we noticed was that most students studied alone.",
+          "exampleZh": "我们首先注意到的是，大多数学生都是一个人学习的。",
+          "keywords": [
+            "第一项发现",
+            "第一个发现"
+          ],
+          "pair": "finding"
+        },
+        {
+          "id": "first-05",
+          "en": "My first point is that",
+          "zh": "我想说的第一点是…",
+          "usage": "接完整观点",
+          "example": "My first point is that study habits vary across subjects.",
+          "exampleZh": "我想说的第一点是，不同学科的学习习惯有所不同。",
+          "keywords": [
+            "第一个观点"
+          ],
+          "pair": "point"
+        },
+        {
+          "id": "first-06",
+          "en": "First of all,",
+          "zh": "首先，…",
+          "usage": "说出最先要做或说的事",
+          "example": "First of all, I'd like to thank our volunteers.",
+          "exampleZh": "首先，我想感谢我们的志愿者。",
+          "keywords": [
+            "首先要"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "second",
+      "zh": "其次",
+      "keywords": [
+        "第二",
+        "第二点",
+        "第二条",
+        "第二项",
+        "第二个",
+        "再者",
+        "第二个方面",
+        "second"
+      ],
+      "entries": [
+        {
+          "id": "second-01",
+          "en": "Second,",
+          "zh": "其次，…",
+          "usage": "接着列出第二点",
+          "example": "Second, many preferred to study at night.",
+          "exampleZh": "其次，很多人更喜欢晚上学习。",
+          "keywords": [],
+          "pair": "count"
+        },
+        {
+          "id": "second-02",
+          "en": "Next,",
+          "zh": "接下来，…",
+          "usage": "继续讲下一项",
+          "example": "Next, let's look at when they studied.",
+          "exampleZh": "接下来，我们看看他们在什么时间学习。",
+          "keywords": [
+            "接下来",
+            "然后",
+            "下一步"
+          ],
+          "pair": "begin"
+        },
+        {
+          "id": "second-03",
+          "en": "Let's move on to",
+          "zh": "我们接着来看…",
+          "usage": "转到另一个话题",
+          "example": "Let's move on to the time of day they studied.",
+          "exampleZh": "我们接着来看他们在一天中的什么时间学习。",
+          "keywords": [
+            "转到",
+            "下一部分",
+            "换话题",
+            "接下来"
+          ],
+          "pair": "topic"
+        },
+        {
+          "id": "second-04",
+          "en": "The second thing we noticed was that",
+          "zh": "我们注意到的第二点是…",
+          "usage": "报告第二项发现",
+          "example": "The second thing we noticed was that many preferred to study at night.",
+          "exampleZh": "我们注意到的第二点是，很多人更喜欢晚上学习。",
+          "keywords": [
+            "第二项发现",
+            "第二个发现"
+          ],
+          "pair": "finding"
+        },
+        {
+          "id": "second-05",
+          "en": "My second point is that",
+          "zh": "我想说的第二点是…",
+          "usage": "接完整观点",
+          "example": "My second point is that students need quiet spaces to study.",
+          "exampleZh": "我想说的第二点是，学生需要安静的学习空间。",
+          "keywords": [
+            "第二个观点"
+          ],
+          "pair": "point"
+        },
+        {
+          "id": "second-06",
+          "en": "Another thing worth noting is that",
+          "zh": "另一个值得注意的地方是…",
+          "usage": "补充一点，不限定序号",
+          "example": "Another thing worth noting is that some students switched locations.",
+          "exampleZh": "另一个值得注意的地方是，有些学生换了学习地点。",
+          "keywords": [
+            "另外",
+            "还值得注意的是",
+            "补充"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "third",
+      "zh": "第三",
+      "keywords": [
+        "第三点",
+        "第三条",
+        "第三项",
+        "第三个",
+        "third"
+      ],
+      "entries": [
+        {
+          "id": "third-01",
+          "en": "Third,",
+          "zh": "第三，…",
+          "usage": "明确列出第三项",
+          "example": "Third, we checked how much each option cost.",
+          "exampleZh": "第三，我们核查了每个选项的成本。",
+          "keywords": []
+        },
+        {
+          "id": "third-02",
+          "en": "My third point is that",
+          "zh": "我想说的第三点是…",
+          "usage": "接完整观点",
+          "example": "My third point is that access matters as much as price.",
+          "exampleZh": "我想说的第三点是，是否方便使用和价格同样重要。",
+          "keywords": []
+        },
+        {
+          "id": "third-03",
+          "en": "The third issue is",
+          "zh": "第三个问题是…",
+          "usage": "接问题的名称或内容",
+          "example": "The third issue is the lack of storage space.",
+          "exampleZh": "第三个问题是储物空间不足。",
+          "keywords": [
+            "第三个问题"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "last",
+      "zh": "最后",
+      "keywords": [
+        "最后一点",
+        "最后一项",
+        "最后是",
+        "最后一个",
+        "最终",
+        "末尾",
+        "最后一步",
+        "finally"
+      ],
+      "entries": [
+        {
+          "id": "last-01",
+          "en": "Finally,",
+          "zh": "最后，…",
+          "usage": "列举的最后一点",
+          "example": "Finally, we asked how often they studied in groups.",
+          "exampleZh": "最后，我们询问了他们多久参加一次小组学习。",
+          "keywords": [],
+          "pair": "count"
+        },
+        {
+          "id": "last-02",
+          "en": "Lastly,",
+          "zh": "最后，…",
+          "usage": "结束一组并列内容",
+          "example": "Lastly, we asked about breaks.",
+          "exampleZh": "最后，我们还问了休息的情况。",
+          "keywords": [],
+          "pair": "begin"
+        },
+        {
+          "id": "last-03",
+          "en": "Let's finish with",
+          "zh": "最后我们来看看…",
+          "usage": "接收尾的话题",
+          "example": "Let's finish with a quick example.",
+          "exampleZh": "最后我们来看一个简单的例子。",
+          "keywords": [],
+          "pair": "topic"
+        },
+        {
+          "id": "last-04",
+          "en": "The last thing we noticed was that",
+          "zh": "我们最后注意到的是…",
+          "usage": "最后一项发现",
+          "example": "The last thing we noticed was that students took frequent breaks.",
+          "exampleZh": "我们最后注意到的是，学生们经常停下来休息。",
+          "keywords": [],
+          "pair": "finding"
+        },
+        {
+          "id": "last-05",
+          "en": "My final point is that",
+          "zh": "我最后想说的一点是…",
+          "usage": "结束论述",
+          "example": "My final point is that a single approach won't suit everyone.",
+          "exampleZh": "我最后想说的一点是，单一方法很难适合所有人。",
+          "keywords": [],
+          "pair": "point"
+        },
+        {
+          "id": "last-06",
+          "en": "One last thing before we move on.",
+          "zh": "往下讲之前，还有最后一点。",
+          "usage": "一节收尾，后面还有内容",
+          "example": "One last thing before we move on. These numbers only cover weekdays.",
+          "exampleZh": "往下讲之前，还有最后一点。这些数字只涵盖工作日。",
+          "keywords": [
+            "最后提醒"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lead",
+      "zh": "引出",
+      "keywords": [
+        "引入",
+        "引出话题",
+        "过渡",
+        "承接",
+        "铺垫",
+        "转场",
+        "引出下文",
+        "承上启下",
+        "引出主题",
+        "transition"
+      ],
+      "entries": [
+        {
+          "id": "lead-01",
+          "en": "This brings us to",
+          "zh": "说到这里，就引出了…",
+          "usage": "承接上文，接话题",
+          "example": "This brings us to our main research question.",
+          "exampleZh": "说到这里，就引出了我们的核心研究问题。",
+          "keywords": [
+            "引出研究问题",
+            "引出问题",
+            "承接上文",
+            "承接",
+            "引出话题",
+            "过渡"
+          ]
+        },
+        {
+          "id": "lead-02",
+          "en": "With that in mind, let's look at",
+          "zh": "带着这一点，我们来看看…",
+          "usage": "联系上文再看新内容",
+          "example": "With that in mind, let's look at the survey results.",
+          "exampleZh": "带着这一点，我们来看看问卷结果。",
+          "keywords": [
+            "引出结果",
+            "承接上文",
+            "接上文"
+          ]
+        },
+        {
+          "id": "lead-03",
+          "en": "That raises an important question.",
+          "zh": "这就引出了一个重要问题。",
+          "usage": "下一句直接发问",
+          "example": "That raises an important question. Where do students study best?",
+          "exampleZh": "这就引出了一个重要问题。学生在哪里学习效果最好？",
+          "keywords": [
+            "引出问题",
+            "引出疑问",
+            "引出一个问题"
+          ]
+        },
+        {
+          "id": "lead-04",
+          "en": "To understand why, let's go back to",
+          "zh": "要理解原因，我们得回到…",
+          "usage": "回到背景或某段时间",
+          "example": "To understand why, let's go back to the week before exams.",
+          "exampleZh": "要理解原因，我们得回到考试前一周。",
+          "keywords": [
+            "引出背景",
+            "回溯"
+          ]
+        },
+        {
+          "id": "lead-05",
+          "en": "Now that we've covered the background, let's turn to",
+          "zh": "背景介绍完了，接下来看看…",
+          "usage": "从背景转入下一部分",
+          "example": "Now that we've covered the background, let's turn to our methods.",
+          "exampleZh": "背景介绍完了，接下来看看我们的研究方法。",
+          "keywords": [
+            "引出下文",
+            "下一部分",
+            "过渡到方法"
+          ]
+        },
+        {
+          "id": "lead-06",
+          "en": "That leads to my next point.",
+          "zh": "这就引出了我的下一点。",
+          "usage": "前后两点有逻辑联系",
+          "example": "That leads to my next point. We also need a way to measure noise.",
+          "exampleZh": "这就引出了我的下一点。我们还需要一种测量噪声的方法。",
+          "keywords": [
+            "下一点",
+            "接下来"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "propose",
+      "zh": "提出",
+      "keywords": [
+        "提出想法",
+        "提出一个想法",
+        "抛出",
+        "propose"
+      ],
+      "entries": [
+        {
+          "id": "propose-01",
+          "en": "We wanted to find out",
+          "zh": "我们想弄清楚…",
+          "usage": "研究问题，接间接问句",
+          "example": "We wanted to find out whether study groups helped students focus.",
+          "exampleZh": "我们想弄清楚，小组学习是否有助于学生集中注意力。",
+          "keywords": [
+            "提出问题",
+            "提出研究问题",
+            "研究问题"
+          ]
+        },
+        {
+          "id": "propose-02",
+          "en": "Let me ask you a question.",
+          "zh": "我想问大家一个问题。",
+          "usage": "向听众提问，后接直接问句",
+          "example": "Let me ask you a question. When do you study best?",
+          "exampleZh": "我想问大家一个问题。你们什么时候学习效率最高？",
+          "keywords": [
+            "提出问题",
+            "提出一个问题",
+            "提问",
+            "问观众",
+            "互动",
+            "抛出问题"
+          ]
+        },
+        {
+          "id": "propose-03",
+          "en": "I'd like to argue that",
+          "zh": "我想提出的观点是…",
+          "usage": "提出能用论据支持的观点",
+          "example": "I'd like to argue that study spaces deserve more attention.",
+          "exampleZh": "我想提出的观点是，学习空间值得更多关注。",
+          "keywords": [
+            "提出观点",
+            "表达观点",
+            "我的观点",
+            "论点"
+          ]
+        },
+        {
+          "id": "propose-04",
+          "en": "Our hypothesis was that",
+          "zh": "我们的假设是…",
+          "usage": "说明研究开始时的假设",
+          "example": "Our hypothesis was that students would study longer in groups.",
+          "exampleZh": "我们的假设是，学生在小组中会学习更长时间。",
+          "keywords": [
+            "提出假设",
+            "假设",
+            "研究假设"
+          ]
+        },
+        {
+          "id": "propose-05",
+          "en": "One solution we'd like to propose is",
+          "zh": "我们想提出的一种解决办法是…",
+          "usage": "接方案名称",
+          "example": "One solution we'd like to propose is a booking system for quiet rooms.",
+          "exampleZh": "我们想提出的一种解决办法是为安静自习室设置预约系统。",
+          "keywords": [
+            "提出方案",
+            "解决方案",
+            "提出解决方案",
+            "提出办法"
+          ]
+        },
+        {
+          "id": "propose-06",
+          "en": "We recommend that",
+          "zh": "我们建议…",
+          "usage": "接主语和动词原形",
+          "example": "We recommend that the library extend its opening hours.",
+          "exampleZh": "我们建议图书馆延长开放时间。",
+          "keywords": [
+            "提出建议",
+            "建议"
+          ]
+        },
+        {
+          "id": "propose-07",
+          "en": "Here's what we wanted to know.",
+          "zh": "我们想知道的是这个问题。",
+          "usage": "下一句直接说研究问题",
+          "example": "Here's what we wanted to know. Does studying in a group help students focus?",
+          "exampleZh": "我们想知道的是这个问题。小组学习有助于学生集中注意力吗？",
+          "keywords": [
+            "提出问题",
+            "提出研究问题",
+            "研究问题"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "move",
+      "zh": "接下来",
+      "keywords": [
+        "下一个",
+        "下一部分",
+        "接着",
+        "然后",
+        "下一点",
+        "换话题",
+        "转到",
+        "进入下一部分",
+        "过渡到",
+        "切到",
+        "切换话题",
+        "next"
+      ],
+      "entries": [
+        {
+          "id": "move-01",
+          "en": "Now let's turn to",
+          "zh": "现在我们转到…",
+          "usage": "直接切换主题",
+          "example": "Now let's turn to the results of our interviews.",
+          "exampleZh": "现在我们来谈谈访谈结果。",
+          "keywords": [
+            "过渡",
+            "接下来",
+            "结果"
+          ]
+        },
+        {
+          "id": "move-02",
+          "en": "I'd now like to focus on",
+          "zh": "接下来我想重点谈谈…",
+          "usage": "缩小范围，接具体方面",
+          "example": "I'd now like to focus on the two smallest groups.",
+          "exampleZh": "接下来我想重点谈谈人数最少的两组。",
+          "keywords": [
+            "重点",
+            "聚焦"
+          ]
+        },
+        {
+          "id": "move-03",
+          "en": "Moving on to",
+          "zh": "接下来谈到…",
+          "usage": "接话题和逗号，再接主句",
+          "example": "Moving on to cost, we found a similar pattern.",
+          "exampleZh": "接下来谈到成本，我们发现了类似的规律。",
+          "keywords": [
+            "过渡"
+          ]
+        },
+        {
+          "id": "move-04",
+          "en": "That covers",
+          "zh": "关于…就讲到这里",
+          "usage": "收住上一部分，接话题",
+          "example": "That covers the design. Now let's see how it performed.",
+          "exampleZh": "设计就讲到这里。现在看看实际效果。",
+          "keywords": [
+            "告一段落",
+            "小结"
+          ]
+        },
+        {
+          "id": "move-05",
+          "en": "On the next slide,",
+          "zh": "下一页上，…",
+          "usage": "口头介绍下页的内容",
+          "example": "On the next slide, you'll see the same data by age group.",
+          "exampleZh": "下一页上，大家会看到同一组数据按年龄分组后的情况。",
+          "keywords": [
+            "下一张",
+            "下页",
+            "口头翻页",
+            "下一页"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revisit",
+      "zh": "回到",
+      "keywords": [
+        "回到主题",
+        "回顾",
+        "回头看",
+        "回到正题",
+        "回顾前面",
+        "前面提到",
+        "刚才提到",
+        "上文",
+        "之前提到",
+        "回到刚才"
+      ],
+      "entries": [
+        {
+          "id": "revisit-01",
+          "en": "Let's go back to",
+          "zh": "我们回到…",
+          "usage": "接先前的话题",
+          "example": "Let's go back to the question we started with.",
+          "exampleZh": "我们回到开头提出的问题。",
+          "keywords": [
+            "回到问题",
+            "回到开头"
+          ]
+        },
+        {
+          "id": "revisit-02",
+          "en": "As I mentioned earlier,",
+          "zh": "正如我之前提到的，…",
+          "usage": "提醒听众前面讲过的内容",
+          "example": "As I mentioned earlier, we ran two rounds of interviews.",
+          "exampleZh": "正如我之前提到的，我们做了两轮访谈。",
+          "keywords": [
+            "如前所述",
+            "前面说过"
+          ]
+        },
+        {
+          "id": "revisit-03",
+          "en": "Remember the example of",
+          "zh": "还记得…的例子吗？",
+          "usage": "补上对象并以问号结尾",
+          "example": "Remember the example of the empty bus stop?",
+          "exampleZh": "还记得那个空无一人的公交站的例子吗？",
+          "keywords": [
+            "还记得",
+            "回顾例子"
+          ]
+        },
+        {
+          "id": "revisit-04",
+          "en": "This ties in with",
+          "zh": "这和…是联系在一起的",
+          "usage": "把当前观点连回旧内容",
+          "example": "This ties in with what we saw in the first chart.",
+          "exampleZh": "这和我们在第一张图里看到的情况有关。",
+          "keywords": [
+            "联系",
+            "呼应",
+            "承接"
+          ]
+        },
+        {
+          "id": "revisit-05",
+          "en": "Where does that leave us?",
+          "zh": "那么，我们现在能得出什么结论？",
+          "usage": "回顾进展后转入判断",
+          "example": "Where does that leave us? We have two routes left to test.",
+          "exampleZh": "那么，我们现在能得出什么结论？还有两条路线需要测试。",
+          "keywords": [
+            "小结",
+            "进展"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "handover",
+      "zh": "交接",
+      "keywords": [
+        "交棒",
+        "换人",
+        "交给",
+        "交给队友",
+        "切人",
+        "队友",
+        "下一个人",
+        "移交",
+        "交接词",
+        "交给下一位",
+        "换人讲",
+        "handover"
+      ],
+      "entries": [
+        {
+          "id": "handover-01",
+          "en": "I'll now hand over to",
+          "zh": "接下来交给…",
+          "usage": "自然交接，接人名",
+          "example": "I'll now hand over to Alex, who will walk us through the results.",
+          "exampleZh": "接下来交给 Alex，带大家看一下结果。",
+          "keywords": [
+            "交给队友"
+          ]
+        },
+        {
+          "id": "handover-02",
+          "en": "Over to you,",
+          "zh": "交给你了，…",
+          "usage": "简短交接，接人名",
+          "example": "Over to you, Alex.",
+          "exampleZh": "交给你了，Alex。",
+          "keywords": [
+            "简短交接"
+          ]
+        },
+        {
+          "id": "handover-03",
+          "en": "Let me pass it over to",
+          "zh": "接下来请…继续",
+          "usage": "语气轻松，接人名",
+          "example": "Let me pass it over to Sam for the next part.",
+          "exampleZh": "接下来请 Sam 继续讲下一部分。",
+          "keywords": []
+        },
+        {
+          "id": "handover-04",
+          "en": "I'd now like to invite",
+          "zh": "现在我想请…",
+          "usage": "较正式，接人名、to 和动词原形",
+          "example": "I'd now like to invite Mia to present our findings.",
+          "exampleZh": "现在我想请 Mia 介绍我们的发现。",
+          "keywords": [
+            "正式交接"
+          ]
+        },
+        {
+          "id": "handover-05",
+          "en": "To explain what we found, I'll hand over to",
+          "zh": "下面请…来解释我们的发现",
+          "usage": "先说明分工，再接人名",
+          "example": "To explain what we found, I'll hand over to Jamie.",
+          "exampleZh": "下面请 Jamie 来解释我们的发现。",
+          "keywords": [
+            "交接结果"
+          ]
+        },
+        {
+          "id": "handover-06",
+          "en": "I'll turn things over to",
+          "zh": "下面交给…",
+          "usage": "接人名，可补充分工",
+          "example": "I'll turn things over to Alex for a closer look at the data.",
+          "exampleZh": "下面交给 Alex，带大家仔细看看数据。",
+          "keywords": [
+            "交给别人"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "takeover",
+      "zh": "接话",
+      "keywords": [
+        "接棒",
+        "接手",
+        "接上一个人",
+        "接过话头",
+        "承接队友",
+        "接着讲",
+        "接过来",
+        "接上",
+        "队友讲完",
+        "接着队友"
+      ],
+      "entries": [
+        {
+          "id": "takeover-01",
+          "en": "Thanks,",
+          "zh": "谢谢，…",
+          "usage": "接队友名字，再说自己的部分",
+          "example": "Thanks, Alex. I'll take it from here.",
+          "exampleZh": "谢谢你，Alex。接下来我来讲。",
+          "keywords": [
+            "感谢队友"
+          ]
+        },
+        {
+          "id": "takeover-02",
+          "en": "Picking up where",
+          "zh": "接着…刚才讲到的地方，…",
+          "usage": "接人名、left off 和主句",
+          "example": "Picking up where Mia left off, let's look at the second case.",
+          "exampleZh": "接着 Mia 刚才讲到的地方，我们来看看第二个案例。",
+          "keywords": [
+            "接着上一位"
+          ]
+        },
+        {
+          "id": "takeover-03",
+          "en": "Building on what",
+          "zh": "在…刚才所说的基础上，…",
+          "usage": "接人名和 said，再继续主句",
+          "example": "Building on what Sam just said, I'd like to add one detail.",
+          "exampleZh": "在 Sam 刚才所说的基础上，我想补充一个细节。",
+          "keywords": [
+            "承接上文",
+            "补充队友"
+          ]
+        },
+        {
+          "id": "takeover-04",
+          "en": "For my part, I'll focus on",
+          "zh": "我负责的部分主要讲…",
+          "usage": "说明自己的分工",
+          "example": "For my part, I'll focus on how we tested the design.",
+          "exampleZh": "我负责的部分主要讲我们如何测试这个设计。",
+          "keywords": [
+            "我的部分",
+            "分工"
+          ]
+        },
+        {
+          "id": "takeover-05",
+          "en": "As you just heard,",
+          "zh": "正如大家刚才听到的，…",
+          "usage": "接前一位讲者的结论",
+          "example": "As you just heard, the trial lasted two weeks.",
+          "exampleZh": "正如大家刚才听到的，试行持续了两周。",
+          "keywords": [
+            "承接上文"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "add",
+      "zh": "补充",
+      "keywords": [
+        "另外",
+        "此外",
+        "而且",
+        "并且",
+        "再补充",
+        "还有",
+        "加上",
+        "再说一点",
+        "补充一点",
+        "加一点",
+        "递进"
+      ],
+      "entries": [
+        {
+          "id": "add-01",
+          "en": "Also,",
+          "zh": "另外，…",
+          "usage": "口语补充，接完整句",
+          "example": "Also, the rooms are free to book.",
+          "exampleZh": "另外，预约这些房间是免费的。",
+          "keywords": [
+            "另外"
+          ]
+        },
+        {
+          "id": "add-02",
+          "en": "In addition,",
+          "zh": "此外，…",
+          "usage": "较正式，并列补充",
+          "example": "In addition, we collected feedback from staff.",
+          "exampleZh": "此外，我们还收集了工作人员的反馈。",
+          "keywords": [
+            "此外"
+          ]
+        },
+        {
+          "id": "add-03",
+          "en": "On top of that,",
+          "zh": "除此之外还…",
+          "usage": "口语中叠加另一项理由",
+          "example": "On top of that, the new layout costs less.",
+          "exampleZh": "除此之外，新布局的成本还更低。",
+          "keywords": [
+            "而且"
+          ]
+        },
+        {
+          "id": "add-04",
+          "en": "There's also the question of",
+          "zh": "另外还有…的问题",
+          "usage": "接需要考虑的因素",
+          "example": "There's also the question of who maintains the equipment.",
+          "exampleZh": "另外还有谁来维护设备的问题。",
+          "keywords": [
+            "还有一个问题"
+          ]
+        },
+        {
+          "id": "add-05",
+          "en": "I'd add that",
+          "zh": "我还想补充一点，…",
+          "usage": "接完整句",
+          "example": "I'd add that our volunteers designed the survey themselves.",
+          "exampleZh": "我还想补充一点，问卷是志愿者自己设计的。",
+          "keywords": [
+            "补充观点",
+            "补充一点"
+          ]
+        },
+        {
+          "id": "add-06",
+          "en": "More importantly,",
+          "zh": "更重要的是，…",
+          "usage": "强调后一点更重要",
+          "example": "More importantly, students could choose their own schedules.",
+          "exampleZh": "更重要的是，学生可以自己安排时间。",
+          "keywords": [
+            "更重要的是",
+            "递进",
+            "强调"
+          ]
+        },
+        {
+          "id": "add-07",
+          "en": "What's more,",
+          "zh": "而且，…",
+          "usage": "让后一条理由更有分量",
+          "example": "What's more, we can test the idea this week.",
+          "exampleZh": "而且，我们这周就可以试验这个想法。",
+          "keywords": [
+            "更进一步"
+          ]
+        },
+        {
+          "id": "add-08",
+          "en": "Moreover,",
+          "zh": "而且，进一步说…",
+          "usage": "较正式，补充支持同一观点的理由",
+          "example": "Moreover, the system works without a network connection.",
+          "exampleZh": "而且，这套系统离线也能运行。",
+          "keywords": [
+            "进一步说",
+            "更进一步"
+          ]
+        },
+        {
+          "id": "add-09",
+          "en": "Furthermore,",
+          "zh": "此外，进一步说…",
+          "usage": "较正式，接补充论据",
+          "example": "Furthermore, each group used the same equipment.",
+          "exampleZh": "此外，各组使用的都是同一套设备。",
+          "keywords": [
+            "进一步说",
+            "递进"
+          ]
+        },
+        {
+          "id": "add-10",
+          "en": "Besides,",
+          "zh": "再说，…",
+          "usage": "口语中补充一条理由",
+          "example": "Besides, we already have enough volunteers.",
+          "exampleZh": "再说，我们已经有足够的志愿者了。",
+          "keywords": [
+            "再说",
+            "况且"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emphasis",
+      "zh": "强调",
+      "keywords": [
+        "重点",
+        "重要",
+        "尤其",
+        "特别",
+        "注意",
+        "值得注意",
+        "强调一下",
+        "最重要的是",
+        "关键"
+      ],
+      "entries": [
+        {
+          "id": "emphasis-01",
+          "en": "The key point here is that",
+          "zh": "这里的关键是…",
+          "usage": "接核心观点",
+          "example": "The key point here is that the two groups started at different levels.",
+          "exampleZh": "这里的关键是，两组的起点不同。",
+          "keywords": [
+            "核心"
+          ]
+        },
+        {
+          "id": "emphasis-02",
+          "en": "What matters most is",
+          "zh": "最重要的是…",
+          "usage": "接名词或从句",
+          "example": "What matters most is how quickly students get feedback.",
+          "exampleZh": "最重要的是学生多快能收到反馈。",
+          "keywords": []
+        },
+        {
+          "id": "emphasis-03",
+          "en": "I'd like to draw your attention to",
+          "zh": "我想请大家特别留意…",
+          "usage": "请听众注意具体对象",
+          "example": "I'd like to draw your attention to the small gap in the middle.",
+          "exampleZh": "我想请大家特别留意中间的那段小间隔。",
+          "keywords": [
+            "注意看",
+            "看这里"
+          ]
+        },
+        {
+          "id": "emphasis-04",
+          "en": "It's worth noting that",
+          "zh": "值得注意的是…",
+          "usage": "补充容易忽略的事实",
+          "example": "It's worth noting that no one dropped out of the second round.",
+          "exampleZh": "值得注意的是，第二轮没有人退出。",
+          "keywords": [
+            "值得一提"
+          ]
+        },
+        {
+          "id": "emphasis-05",
+          "en": "In particular,",
+          "zh": "尤其是，…",
+          "usage": "从一般情况转向具体情况",
+          "example": "In particular, new students found the map useful.",
+          "exampleZh": "尤其是新生，他们觉得这张地图很有用。",
+          "keywords": [
+            "特别是",
+            "尤其"
+          ]
+        },
+        {
+          "id": "emphasis-06",
+          "en": "Let me stress one point.",
+          "zh": "我想强调一点。",
+          "usage": "停一句，再说关键内容",
+          "example": "Let me stress one point. These figures are estimates.",
+          "exampleZh": "我想强调一点。这些数字是估算值。",
+          "keywords": [
+            "强调一点"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "example",
+      "zh": "举例",
+      "keywords": [
+        "例如",
+        "比如",
+        "比方说",
+        "举个例子",
+        "例子",
+        "举例子",
+        "举例说明",
+        "案例",
+        "引出例子",
+        "举个栗子",
+        "例证",
+        "example"
+      ],
+      "entries": [
+        {
+          "id": "example-01",
+          "en": "For example,",
+          "zh": "例如，…",
+          "usage": "接完整例句",
+          "example": "For example, some students book a seat before breakfast.",
+          "exampleZh": "例如，有些学生早餐前就会预约座位。",
+          "keywords": []
+        },
+        {
+          "id": "example-02",
+          "en": "For instance,",
+          "zh": "比如说，…",
+          "usage": "用一个具体情况说明",
+          "example": "For instance, one team tested the app on a bus.",
+          "exampleZh": "比如说，有一组在公交车上测试了这个应用。",
+          "keywords": []
+        },
+        {
+          "id": "example-03",
+          "en": "Here's an example of",
+          "zh": "这里有一个…的例子",
+          "usage": "接名词或间接问句",
+          "example": "Here's an example of how one student planned her week.",
+          "exampleZh": "这里有个例子，展示了一名学生怎样安排一周的时间。",
+          "keywords": [
+            "引出"
+          ]
+        },
+        {
+          "id": "example-04",
+          "en": "Take",
+          "zh": "就拿…来说",
+          "usage": "接对象，再加 for example",
+          "example": "Take our campus café, for example.",
+          "exampleZh": "就拿我们学校的咖啡馆来说。",
+          "keywords": []
+        },
+        {
+          "id": "example-05",
+          "en": "A good example is",
+          "zh": "一个很好的例子是…",
+          "usage": "接有代表性的实例",
+          "example": "A good example is the sign by the main entrance.",
+          "exampleZh": "一个很好的例子是正门旁边的标牌。",
+          "keywords": [
+            "典型例子"
+          ]
+        },
+        {
+          "id": "example-06",
+          "en": "Let me show you what I mean.",
+          "zh": "我给大家举个具体的例子。",
+          "usage": "把抽象说法变成演示",
+          "example": "Let me show you what I mean. Watch what happens when I tap this icon.",
+          "exampleZh": "我给大家举个具体的例子。看看我点这个图标时会发生什么。",
+          "keywords": [
+            "演示"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rephrase",
+      "zh": "换句话说",
+      "keywords": [
+        "换言之",
+        "也就是说",
+        "我的意思是",
+        "重新表述",
+        "改述",
+        "换个说法",
+        "换一种说法",
+        "通俗点说",
+        "简单来说",
+        "简单说",
+        "说白了",
+        "意思是"
+      ],
+      "entries": [
+        {
+          "id": "rephrase-01",
+          "en": "In other words,",
+          "zh": "换句话说，…",
+          "usage": "用另一种说法复述",
+          "example": "In other words, one seat in four was empty.",
+          "exampleZh": "换句话说，每四个座位就有一个空着。",
+          "keywords": []
+        },
+        {
+          "id": "rephrase-02",
+          "en": "To put it another way,",
+          "zh": "换个说法，…",
+          "usage": "换个角度说明同一点",
+          "example": "To put it another way, we filled three quarters of the room.",
+          "exampleZh": "换个说法，这个房间坐满了四分之三。",
+          "keywords": []
+        },
+        {
+          "id": "rephrase-03",
+          "en": "What I mean is that",
+          "zh": "我的意思是…",
+          "usage": "澄清原意，接完整句",
+          "example": "What I mean is that the booking stays active even if nobody shows up.",
+          "exampleZh": "我的意思是，即使没人来，预约仍然有效。",
+          "keywords": [
+            "澄清",
+            "我的意思是"
+          ]
+        },
+        {
+          "id": "rephrase-04",
+          "en": "Put simply,",
+          "zh": "简单地说，…",
+          "usage": "把复杂内容简化",
+          "example": "Put simply, the app counts bookings.",
+          "exampleZh": "简单地说，这个应用统计的是预约次数。",
+          "keywords": [
+            "简单地说",
+            "说白了",
+            "简单说",
+            "简单来说",
+            "简而言之"
+          ]
+        },
+        {
+          "id": "rephrase-05",
+          "en": "Let me put that in everyday terms.",
+          "zh": "我用日常的话来讲。",
+          "usage": "先停一句，再给通俗解释",
+          "example": "Let me put that in everyday terms. It's like saving a seat for a friend.",
+          "exampleZh": "我用日常的话来讲。这就像替朋友占个座位。",
+          "keywords": [
+            "打比方",
+            "通俗解释"
+          ]
+        },
+        {
+          "id": "rephrase-06",
+          "en": "That is to say,",
+          "zh": "也就是说，…",
+          "usage": "较正式，进一步解释",
+          "example": "That is to say, each student could enter only once.",
+          "exampleZh": "也就是说，每个学生只能参加一次。",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "zh": "具体来说",
+      "keywords": [
+        "更具体地说",
+        "具体而言",
+        "具体来讲",
+        "详细来说",
+        "细节",
+        "进一步",
+        "展开",
+        "具体一点",
+        "具体"
+      ],
+      "entries": [
+        {
+          "id": "detail-01",
+          "en": "More specifically,",
+          "zh": "更具体地说，…",
+          "usage": "把范围缩小",
+          "example": "More specifically, we tracked visits between six and eight.",
+          "exampleZh": "更具体地说，我们记录了六点到八点之间的到访情况。",
+          "keywords": []
+        },
+        {
+          "id": "detail-02",
+          "en": "To be precise,",
+          "zh": "准确地说，…",
+          "usage": "补充准确数字或表述",
+          "example": "To be precise, we received 48 complete responses.",
+          "exampleZh": "准确地说，我们收到了 48 份完整答卷。",
+          "keywords": [
+            "准确地说",
+            "更准确地说"
+          ]
+        },
+        {
+          "id": "detail-03",
+          "en": "In practice, this means",
+          "zh": "落实到实际中，就是…",
+          "usage": "接具体做法",
+          "example": "In practice, this means opening the study rooms an hour earlier.",
+          "exampleZh": "落实到实际中，就是让自习室提前一小时开放。",
+          "keywords": [
+            "实际应用",
+            "这意味着"
+          ]
+        },
+        {
+          "id": "detail-04",
+          "en": "Let's break that down.",
+          "zh": "我们把它拆开来看看。",
+          "usage": "逐项说明",
+          "example": "Let's break that down. Half the cost goes toward staffing.",
+          "exampleZh": "我们把它拆开来看看。一半的成本用在人力上。",
+          "keywords": [
+            "拆解",
+            "分析"
+          ]
+        },
+        {
+          "id": "detail-05",
+          "en": "Here's how it works.",
+          "zh": "具体是这样运作的。",
+          "usage": "引出操作过程",
+          "example": "Here's how it works. Students scan a code at the door.",
+          "exampleZh": "具体是这样运作的。学生在门口扫码。",
+          "keywords": [
+            "原理",
+            "怎么运作"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "definition",
+      "zh": "定义",
+      "keywords": [
+        "下定义",
+        "解释概念",
+        "术语",
+        "什么是",
+        "所谓",
+        "含义",
+        "如何定义"
+      ],
+      "entries": [
+        {
+          "id": "definition-01",
+          "en": "When I say",
+          "zh": "我说的…是指…",
+          "usage": "接术语，再接逗号和 I mean",
+          "example": "When I say access, I mean the ability to book a room.",
+          "exampleZh": "我说的使用权限，是指能否预约房间。",
+          "keywords": []
+        },
+        {
+          "id": "definition-02",
+          "en": "In this study, we define",
+          "zh": "在这项研究中，我们把…定义为…",
+          "usage": "接术语，再用 as 给出定义",
+          "example": "In this study, we define a visit as a stay of at least ten minutes.",
+          "exampleZh": "在这项研究中，我们将至少停留十分钟算作一次到访。",
+          "keywords": []
+        },
+        {
+          "id": "definition-03",
+          "en": "Here, the term",
+          "zh": "这里的…一词…",
+          "usage": "接术语，再用 refers to 解释",
+          "example": "Here, the term commuter refers to anyone living off campus.",
+          "exampleZh": "这里的通勤学生一词指所有住在校外的人。",
+          "keywords": []
+        },
+        {
+          "id": "definition-04",
+          "en": "For our purposes,",
+          "zh": "在我们这项工作中，…",
+          "usage": "限定本文采用的口径",
+          "example": "For our purposes, a week runs from Monday to Sunday.",
+          "exampleZh": "在我们这项工作中，一周按周一到周日计算。",
+          "keywords": [
+            "口径"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clarify",
+      "zh": "澄清",
+      "keywords": [
+        "更正",
+        "纠正",
+        "说错了",
+        "重新说",
+        "重说一下",
+        "说准确点",
+        "解释一下",
+        "修正"
+      ],
+      "entries": [
+        {
+          "id": "clarify-01",
+          "en": "Let me rephrase that.",
+          "zh": "我换个说法。",
+          "usage": "临场调整措辞",
+          "example": "Let me rephrase that. We measured visits per day.",
+          "exampleZh": "我换个说法。我们测量的是每天的到访次数。",
+          "keywords": [
+            "换句话说"
+          ]
+        },
+        {
+          "id": "clarify-02",
+          "en": "Just to be clear,",
+          "zh": "我澄清一下，…",
+          "usage": "避免听众误解",
+          "example": "Just to be clear, all three groups had the same time limit.",
+          "exampleZh": "我澄清一下，三组的时限完全相同。",
+          "keywords": [
+            "明确一下"
+          ]
+        },
+        {
+          "id": "clarify-03",
+          "en": "What I meant to say was",
+          "zh": "我刚才想说的是…",
+          "usage": "纠正刚才的说法",
+          "example": "What I meant to say was that the second round was optional.",
+          "exampleZh": "我刚才想说的是，第二轮可以自愿参加。",
+          "keywords": []
+        },
+        {
+          "id": "clarify-04",
+          "en": "Sorry, I meant",
+          "zh": "抱歉，我指的是…",
+          "usage": "口误后接正确内容",
+          "example": "Sorry, I meant fifteen minutes.",
+          "exampleZh": "抱歉，我指的是十五分钟。",
+          "keywords": [
+            "口误"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "similar",
+      "zh": "相似",
+      "keywords": [
+        "同样",
+        "类似",
+        "类似地",
+        "一样",
+        "相同点",
+        "共同点",
+        "同理",
+        "相似之处",
+        "也是"
+      ],
+      "entries": [
+        {
+          "id": "similar-01",
+          "en": "Similarly,",
+          "zh": "同样，…",
+          "usage": "接另一组相似情况",
+          "example": "Similarly, the evening group preferred shorter sessions.",
+          "exampleZh": "同样，晚间组也偏好时间短一些的活动。",
+          "keywords": []
+        },
+        {
+          "id": "similar-02",
+          "en": "Likewise,",
+          "zh": "同样地，…",
+          "usage": "较正式，补充相同趋势",
+          "example": "Likewise, the tutors asked for more practice time.",
+          "exampleZh": "同样地，辅导老师也希望有更多练习时间。",
+          "keywords": []
+        },
+        {
+          "id": "similar-03",
+          "en": "We saw the same pattern in",
+          "zh": "我们在…也看到了同样的规律",
+          "usage": "接另一个群体或数据集",
+          "example": "We saw the same pattern in the second survey.",
+          "exampleZh": "我们在第二次调查中也看到了同样的规律。",
+          "keywords": []
+        },
+        {
+          "id": "similar-04",
+          "en": "What the two have in common is",
+          "zh": "两者的共同点是…",
+          "usage": "接共有特征",
+          "example": "What the two have in common is a clear starting point.",
+          "exampleZh": "两者的共同点是都有清晰的起点。",
+          "keywords": []
+        },
+        {
+          "id": "similar-05",
+          "en": "Much like",
+          "zh": "和…很相似，…",
+          "usage": "接比较对象，再接主句",
+          "example": "Much like the first group, the second group needed a reminder.",
+          "exampleZh": "和第一组很相似，第二组也需要提醒。",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "zh": "对比",
+      "keywords": [
+        "相比",
+        "比较",
+        "比较一下",
+        "相比之下",
+        "区别",
+        "不同",
+        "不同之处",
+        "相较而言",
+        "反观",
+        "相反",
+        "对照",
+        "contrast"
+      ],
+      "entries": [
+        {
+          "id": "contrast-01",
+          "en": "By contrast,",
+          "zh": "相比之下，…",
+          "usage": "前后是不同的情况",
+          "example": "By contrast, the second room was nearly empty.",
+          "exampleZh": "相比之下，第二间教室几乎是空的。",
+          "keywords": [
+            "对照"
+          ]
+        },
+        {
+          "id": "contrast-02",
+          "en": "Compared with",
+          "zh": "和…相比，…",
+          "usage": "接比较对象，再接主句",
+          "example": "Compared with last year, attendance went up slightly.",
+          "exampleZh": "和去年相比，出席人数略有上升。",
+          "keywords": [
+            "与之相比",
+            "去年相比",
+            "比较"
+          ]
+        },
+        {
+          "id": "contrast-03",
+          "en": "The main difference is that",
+          "zh": "主要区别是…",
+          "usage": "点明具体差异",
+          "example": "The main difference is that only one version lets you save a draft.",
+          "exampleZh": "主要区别是，只有一个版本可以保存草稿。",
+          "keywords": []
+        },
+        {
+          "id": "contrast-04",
+          "en": "Unlike",
+          "zh": "和…不同，…",
+          "usage": "接名词，主句主语与之比较",
+          "example": "Unlike the first design, this one works offline.",
+          "exampleZh": "和第一个设计不同，这个设计可以离线运行。",
+          "keywords": []
+        },
+        {
+          "id": "contrast-05",
+          "en": "On the other hand,",
+          "zh": "另一方面，…",
+          "usage": "引出另一面，常带有反差",
+          "example": "On the other hand, a longer trial would cost more.",
+          "exampleZh": "另一方面，试行时间更长也会增加成本。",
+          "keywords": [
+            "另一方面",
+            "但是"
+          ]
+        },
+        {
+          "id": "contrast-06",
+          "en": "In contrast,",
+          "zh": "与此形成对比的是，…",
+          "usage": "较正式，接完整句",
+          "example": "In contrast, the control group showed little change.",
+          "exampleZh": "与此形成对比的是，对照组几乎没有变化。",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "zh": "但是",
+      "keywords": [
+        "不过",
+        "然而",
+        "但",
+        "可是",
+        "转折",
+        "话虽如此",
+        "尽管如此",
+        "反过来说",
+        "却",
+        "尽管这样",
+        "but"
+      ],
+      "entries": [
+        {
+          "id": "turn-01",
+          "en": "But",
+          "zh": "但是…",
+          "usage": "自然转折，直接接主句",
+          "example": "But there's a catch.",
+          "exampleZh": "但是这里有个问题。",
+          "keywords": []
+        },
+        {
+          "id": "turn-02",
+          "en": "However,",
+          "zh": "然而，…",
+          "usage": "语气较正式，接完整句",
+          "example": "However, the difference disappeared after a week.",
+          "exampleZh": "然而，一周后这个差异就消失了。",
+          "keywords": []
+        },
+        {
+          "id": "turn-03",
+          "en": "That said,",
+          "zh": "话虽如此，…",
+          "usage": "承认前一点，再补充另一面",
+          "example": "That said, we still have a lot to learn.",
+          "exampleZh": "话虽如此，我们还有很多要了解。",
+          "keywords": [
+            "话说回来",
+            "即便如此"
+          ]
+        },
+        {
+          "id": "turn-04",
+          "en": "Even so,",
+          "zh": "即便如此，…",
+          "usage": "结果和预期不同",
+          "example": "Even so, most students finished on time.",
+          "exampleZh": "即便如此，大多数学生还是按时完成了。",
+          "keywords": [
+            "即便如此",
+            "还是"
+          ]
+        },
+        {
+          "id": "turn-05",
+          "en": "Still,",
+          "zh": "不过，…",
+          "usage": "短促的口语转折",
+          "example": "Still, the pilot taught us something useful.",
+          "exampleZh": "不过，我们还是从试点中学到了实用的东西。",
+          "keywords": []
+        },
+        {
+          "id": "turn-06",
+          "en": "There's a flip side to this.",
+          "zh": "这件事还有另一面。",
+          "usage": "引出另一种影响",
+          "example": "There's a flip side to this. Longer hours mean higher staffing costs.",
+          "exampleZh": "这件事还有另一面。开放时间越长，人力成本就越高。",
+          "keywords": [
+            "另一面",
+            "另一方面"
+          ]
+        },
+        {
+          "id": "turn-07",
+          "en": "On the contrary,",
+          "zh": "恰恰相反，…",
+          "usage": "直接反驳前面的说法，语气较强",
+          "example": "On the contrary, the new layout slowed people down.",
+          "exampleZh": "恰恰相反，新布局让大家的速度变慢了。",
+          "keywords": [
+            "恰恰相反",
+            "正相反",
+            "反驳",
+            "相反"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "of-course",
+      "zh": "当然",
+      "keywords": [
+        "当然了",
+        "当然也",
+        "自然",
+        "这当然",
+        "当然啦",
+        "ofcourse"
+      ],
+      "entries": [
+        {
+          "id": "of-course-01",
+          "en": "Of course,",
+          "zh": "当然，…",
+          "usage": "补充大家通常会认可的一点",
+          "example": "Of course, everyone has different study habits.",
+          "exampleZh": "当然，每个人的学习习惯都不同。",
+          "keywords": []
+        },
+        {
+          "id": "of-course-02",
+          "en": "Naturally,",
+          "zh": "自然，…／不出所料，…",
+          "usage": "结果在意料之中",
+          "example": "Naturally, students had questions about the new rules.",
+          "exampleZh": "学生对新规定有疑问，这很自然。",
+          "keywords": [
+            "自然而然",
+            "意料之中"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "concession",
+      "zh": "让步",
+      "keywords": [
+        "诚然",
+        "固然",
+        "承认",
+        "不可否认",
+        "无可否认",
+        "的确",
+        "虽然",
+        "确实",
+        "先承认"
+      ],
+      "entries": [
+        {
+          "id": "concession-01",
+          "en": "Admittedly,",
+          "zh": "诚然，得承认…",
+          "usage": "先承认局限，常在下句转折",
+          "example": "Admittedly, our sample was small.",
+          "exampleZh": "得承认，我们的样本量很小。",
+          "keywords": [
+            "当然",
+            "承认局限",
+            "局限"
+          ]
+        },
+        {
+          "id": "concession-02",
+          "en": "Granted,",
+          "zh": "固然，…",
+          "usage": "让步后常接 but",
+          "example": "Granted, the sample was small, but the pattern was clear.",
+          "exampleZh": "样本量固然小，但规律很清楚。",
+          "keywords": [
+            "当然"
+          ]
+        },
+        {
+          "id": "concession-03",
+          "en": "To be fair,",
+          "zh": "公平地说，…",
+          "usage": "补充对另一方有利的情况",
+          "example": "To be fair, some students had to share a device.",
+          "exampleZh": "公平地说，有些学生得和别人共用一台设备。",
+          "keywords": [
+            "当然",
+            "公平地说",
+            "公平来说"
+          ]
+        },
+        {
+          "id": "concession-04",
+          "en": "It's true that",
+          "zh": "的确，…",
+          "usage": "认可一部分，再加限定",
+          "example": "It's true that the trial was short, but we ran it twice.",
+          "exampleZh": "试行时间的确很短，但我们做了两次。",
+          "keywords": [
+            "当然",
+            "的确"
+          ]
+        },
+        {
+          "id": "concession-05",
+          "en": "Although",
+          "zh": "虽然…",
+          "usage": "接从句，再接主句，主句不用 but",
+          "example": "Although the app was free, few students downloaded it.",
+          "exampleZh": "虽然这个应用免费，下载的学生却很少。",
+          "keywords": [
+            "尽管"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reason",
+      "zh": "原因",
+      "keywords": [
+        "因为",
+        "由于",
+        "为什么",
+        "原因是",
+        "这是因为",
+        "理由",
+        "解释原因",
+        "起因",
+        "因为这个",
+        "之所以",
+        "because"
+      ],
+      "entries": [
+        {
+          "id": "reason-01",
+          "en": "That's because",
+          "zh": "这是因为…",
+          "usage": "接完整句，解释刚才的现象",
+          "example": "That's because the building closes early on Fridays.",
+          "exampleZh": "这是因为这栋楼周五会提前关闭。",
+          "keywords": [
+            "那是因为",
+            "为什么"
+          ]
+        },
+        {
+          "id": "reason-02",
+          "en": "One reason is that",
+          "zh": "其中一个原因是…",
+          "usage": "留出其他可能的原因",
+          "example": "One reason is that many students live off campus.",
+          "exampleZh": "其中一个原因是，很多学生住在校外。",
+          "keywords": []
+        },
+        {
+          "id": "reason-03",
+          "en": "The main reason for this is",
+          "zh": "主要原因是…",
+          "usage": "接名词或 that 从句",
+          "example": "The main reason for this is a lack of evening buses.",
+          "exampleZh": "主要原因是晚上的公交车太少。",
+          "keywords": [
+            "主要原因"
+          ]
+        },
+        {
+          "id": "reason-04",
+          "en": "Because",
+          "zh": "因为…",
+          "usage": "先接原因从句，再接主句",
+          "example": "Because we had limited time, we tested only one route.",
+          "exampleZh": "因为时间有限，我们只测试了一条路线。",
+          "keywords": []
+        },
+        {
+          "id": "reason-05",
+          "en": "Because of",
+          "zh": "由于…",
+          "usage": "接名词，再接主句",
+          "example": "Because of the delay, we had to shorten the session.",
+          "exampleZh": "由于延误，我们不得不缩短活动时间。",
+          "keywords": []
+        },
+        {
+          "id": "reason-06",
+          "en": "Given that",
+          "zh": "考虑到…",
+          "usage": "先交代已知条件，再说明决定",
+          "example": "Given that space was limited, we kept the groups small.",
+          "exampleZh": "考虑到空间有限，我们把每组的人数控制得比较少。",
+          "keywords": [
+            "考虑到",
+            "鉴于"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "zh": "所以",
+      "keywords": [
+        "因此",
+        "因而",
+        "于是",
+        "结果是",
+        "导致",
+        "因此我们",
+        "因此就",
+        "由此可见",
+        "因果",
+        "结果就是",
+        "so"
+      ],
+      "entries": [
+        {
+          "id": "result-01",
+          "en": "So,",
+          "zh": "那么，…／所以，…",
+          "usage": "例句用来承接前文，转入下一问",
+          "example": "So, what can we learn from this?",
+          "exampleZh": "那么，我们能从中学到什么？",
+          "keywords": [
+            "那么"
+          ]
+        },
+        {
+          "id": "result-02",
+          "en": "As a result,",
+          "zh": "结果，…",
+          "usage": "引出前面原因造成的结果",
+          "example": "As a result, the library stayed open later.",
+          "exampleZh": "结果，图书馆延长了晚间开放时间。",
+          "keywords": [
+            "结果"
+          ]
+        },
+        {
+          "id": "result-03",
+          "en": "That's why",
+          "zh": "这就是为什么…",
+          "usage": "前面已经给出原因，这里接结果",
+          "example": "That's why we asked about study spaces.",
+          "exampleZh": "这就是我们为什么要询问学习空间的情况。",
+          "keywords": [
+            "这就是为什么",
+            "这就是我为什么",
+            "这就是原因"
+          ]
+        },
+        {
+          "id": "result-04",
+          "en": "For this reason,",
+          "zh": "出于这个原因，…",
+          "usage": "接据此做出的决定",
+          "example": "For this reason, we included a follow-up question.",
+          "exampleZh": "出于这个原因，我们加了一道追问。",
+          "keywords": [
+            "出于这个原因"
+          ]
+        },
+        {
+          "id": "result-05",
+          "en": "Therefore,",
+          "zh": "因此，…",
+          "usage": "较正式，从依据推出结论",
+          "example": "Therefore, we can't generalize these findings to all students.",
+          "exampleZh": "因此，我们不能把这些发现推广到所有学生身上。",
+          "keywords": [
+            "推论"
+          ]
+        },
+        {
+          "id": "result-06",
+          "en": "Consequently,",
+          "zh": "因此，结果是…",
+          "usage": "较正式，说明随后发生的结果",
+          "example": "Consequently, the waiting list grew longer.",
+          "exampleZh": "结果，等候名单变得更长了。",
+          "keywords": []
+        },
+        {
+          "id": "result-07",
+          "en": "This led to",
+          "zh": "这导致了…",
+          "usage": "接结果名词或动词的 -ing 形式",
+          "example": "This led to a drop in repeat bookings.",
+          "exampleZh": "这导致重复预约次数下降。",
+          "keywords": [
+            "造成",
+            "这导致"
+          ]
+        },
+        {
+          "id": "result-08",
+          "en": "So we decided to",
+          "zh": "所以我们决定…",
+          "usage": "口语说明决定，接动词原形",
+          "example": "So we decided to try a shorter survey.",
+          "exampleZh": "所以我们决定试用一份更短的问卷。",
+          "keywords": [
+            "所以我们",
+            "决定"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goal",
+      "zh": "为了",
+      "keywords": [
+        "以便",
+        "为的是",
+        "目的在于",
+        "从而",
+        "这样做是为了"
+      ],
+      "entries": [
+        {
+          "id": "goal-01",
+          "en": "To find out,",
+          "zh": "为了弄清这一点，…",
+          "usage": "承接问题，主句说谁做了什么",
+          "example": "To find out, we compared the two versions.",
+          "exampleZh": "为了弄清这一点，我们比较了两个版本。",
+          "keywords": [
+            "研究方法"
+          ]
+        },
+        {
+          "id": "goal-02",
+          "en": "To make sure",
+          "zh": "为了确保…",
+          "usage": "接从句，再讲采取的措施",
+          "example": "To make sure everyone could join, we offered two time slots.",
+          "exampleZh": "为了确保大家都能参加，我们安排了两个时段。",
+          "keywords": [
+            "确保"
+          ]
+        },
+        {
+          "id": "goal-03",
+          "en": "To avoid",
+          "zh": "为了避免…",
+          "usage": "接名词或动词的 -ing 形式",
+          "example": "To avoid counting anyone twice, we checked the list.",
+          "exampleZh": "为了避免重复计数，我们核对了名单。",
+          "keywords": [
+            "避免"
+          ]
+        },
+        {
+          "id": "goal-04",
+          "en": "The idea was to",
+          "zh": "当时的想法是…",
+          "usage": "口语解释设计意图，接动词原形",
+          "example": "The idea was to give both groups the same task.",
+          "exampleZh": "当时的想法是让两组做同一项任务。",
+          "keywords": [
+            "意图",
+            "初衷"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "condition",
+      "zh": "如果",
+      "keywords": [
+        "条件",
+        "假如",
+        "假设",
+        "假设一下",
+        "万一",
+        "设想",
+        "条件是",
+        "if"
+      ],
+      "entries": [
+        {
+          "id": "condition-01",
+          "en": "If we look at",
+          "zh": "如果我们看一下…",
+          "usage": "接对象和主句",
+          "example": "If we look at the morning data, the gap is much smaller.",
+          "exampleZh": "如果我们看一下上午的数据，就会发现差距小得多。",
+          "keywords": [
+            "看数据"
+          ]
+        },
+        {
+          "id": "condition-02",
+          "en": "Suppose",
+          "zh": "假设…",
+          "usage": "提出假想情境",
+          "example": "Suppose we double the budget. What changes?",
+          "exampleZh": "假设我们把预算翻倍。会有什么变化？",
+          "keywords": [
+            "假设一下"
+          ]
+        },
+        {
+          "id": "condition-03",
+          "en": "Even if",
+          "zh": "即使…",
+          "usage": "假设条件成立，结果仍不变",
+          "example": "Even if we open earlier, some students will still need evening access.",
+          "exampleZh": "即使提前开门，有些学生仍然需要晚上使用。",
+          "keywords": [
+            "即使",
+            "哪怕"
+          ]
+        },
+        {
+          "id": "condition-04",
+          "en": "Unless",
+          "zh": "除非…",
+          "usage": "给出例外条件",
+          "example": "Unless we add more seats, the queue will keep growing.",
+          "exampleZh": "除非增加座位，否则队伍会越来越长。",
+          "keywords": [
+            "除非"
+          ]
+        },
+        {
+          "id": "condition-05",
+          "en": "As long as",
+          "zh": "只要…",
+          "usage": "给出足够的条件",
+          "example": "As long as everyone agrees, we can start next week.",
+          "exampleZh": "只要大家同意，我们下周就可以开始。",
+          "keywords": [
+            "只要"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sequence",
+      "zh": "然后",
+      "keywords": [
+        "随后",
+        "之后",
+        "之后呢",
+        "接着",
+        "接着呢",
+        "时间顺序",
+        "步骤",
+        "流程",
+        "先后",
+        "同时"
+      ],
+      "entries": [
+        {
+          "id": "sequence-01",
+          "en": "Then,",
+          "zh": "然后，…",
+          "usage": "按时间往下讲",
+          "example": "Then, we asked each group to switch tasks.",
+          "exampleZh": "然后，我们请每个小组交换任务。",
+          "keywords": []
+        },
+        {
+          "id": "sequence-02",
+          "en": "After that,",
+          "zh": "在那之后，…",
+          "usage": "承接已完成的步骤",
+          "example": "After that, we checked the recordings.",
+          "exampleZh": "在那之后，我们检查了录音。",
+          "keywords": [
+            "之后"
+          ]
+        },
+        {
+          "id": "sequence-03",
+          "en": "In the meantime,",
+          "zh": "在这期间，…",
+          "usage": "一件事进行时的另一项安排",
+          "example": "In the meantime, the other team prepared the room.",
+          "exampleZh": "在这期间，另一组布置了房间。",
+          "keywords": [
+            "同时",
+            "期间"
+          ]
+        },
+        {
+          "id": "sequence-04",
+          "en": "Meanwhile,",
+          "zh": "与此同时，…",
+          "usage": "转到同时发生的事情",
+          "example": "Meanwhile, a second team tracked arrivals.",
+          "exampleZh": "与此同时，第二个小组记录到场情况。",
+          "keywords": [
+            "与此同时"
+          ]
+        },
+        {
+          "id": "sequence-05",
+          "en": "At the same time,",
+          "zh": "同时，…",
+          "usage": "也可补充需要兼顾的因素",
+          "example": "At the same time, we wanted to keep costs down.",
+          "exampleZh": "同时，我们也希望控制成本。",
+          "keywords": [
+            "同时也"
+          ]
+        },
+        {
+          "id": "sequence-06",
+          "en": "Once that was done,",
+          "zh": "完成这一步后，…",
+          "usage": "上一步结束才进行下一步",
+          "example": "Once that was done, we invited students to try again.",
+          "exampleZh": "完成这一步后，我们请学生再试一次。",
+          "keywords": [
+            "完成之后"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alternative",
+      "zh": "替代",
+      "keywords": [
+        "或者",
+        "另一种选择",
+        "另一个办法",
+        "要不",
+        "相反",
+        "改为",
+        "取而代之",
+        "反而",
+        "换种方式",
+        "其他选择"
+      ],
+      "entries": [
+        {
+          "id": "alternative-01",
+          "en": "Instead,",
+          "zh": "转而，改为…",
+          "usage": "说明实际选择的另一种做法",
+          "example": "Instead, we tried a paper version.",
+          "exampleZh": "我们转而尝试了纸质版本。",
+          "keywords": [
+            "代替"
+          ]
+        },
+        {
+          "id": "alternative-02",
+          "en": "Instead of",
+          "zh": "用另一种方式取代…",
+          "usage": "接名词或动词的 -ing 形式，主句说实际做法",
+          "example": "Instead of adding another button, we changed the label.",
+          "exampleZh": "我们改了标签，没有再增加一个按钮。",
+          "keywords": [
+            "与其"
+          ]
+        },
+        {
+          "id": "alternative-03",
+          "en": "Alternatively,",
+          "zh": "另一种选择是…",
+          "usage": "较正式，接完整句",
+          "example": "Alternatively, we could test both designs at once.",
+          "exampleZh": "另一种选择是同时测试两种设计。",
+          "keywords": []
+        },
+        {
+          "id": "alternative-04",
+          "en": "Another option would be to",
+          "zh": "另一个可选办法是…",
+          "usage": "语气委婉，接动词原形",
+          "example": "Another option would be to extend the trial by a week.",
+          "exampleZh": "另一个可选办法是把试行延长一周。",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "id": "fact",
+      "zh": "其实",
+      "keywords": [
+        "事实上",
+        "实际上",
+        "说实话",
+        "出乎意料",
+        "没想到",
+        "令人惊讶",
+        "结果发现",
+        "反倒"
+      ],
+      "entries": [
+        {
+          "id": "fact-01",
+          "en": "In fact,",
+          "zh": "事实上，…",
+          "usage": "用事实加强或修正上一点",
+          "example": "In fact, the smallest team finished first.",
+          "exampleZh": "事实上，人数最少的小组最先完成了任务。",
+          "keywords": []
+        },
+        {
+          "id": "fact-02",
+          "en": "Actually,",
+          "zh": "其实，…",
+          "usage": "口语中纠正预期或补充实情",
+          "example": "Actually, the second version took longer to build.",
+          "exampleZh": "其实，做第二个版本花了更长时间。",
+          "keywords": [
+            "实际上"
+          ]
+        },
+        {
+          "id": "fact-03",
+          "en": "It turns out that",
+          "zh": "后来发现…",
+          "usage": "引出后来才知道的情况",
+          "example": "It turns out that most people had already tried both routes.",
+          "exampleZh": "后来发现，大多数人已经试过两条路线了。",
+          "keywords": [
+            "原来",
+            "结果发现"
+          ]
+        },
+        {
+          "id": "fact-04",
+          "en": "What surprised us was",
+          "zh": "让我们意外的是…",
+          "usage": "接名词或从句",
+          "example": "What surprised us was how quickly the queue disappeared.",
+          "exampleZh": "让我们意外的是，队伍一下子就散了。",
+          "keywords": [
+            "意外的是"
+          ]
+        },
+        {
+          "id": "fact-05",
+          "en": "Interestingly,",
+          "zh": "有意思的是，…",
+          "usage": "指出值得关注的现象",
+          "example": "Interestingly, the two groups chose the same name.",
+          "exampleZh": "有意思的是，两组选择了同一个名字。",
+          "keywords": [
+            "有趣的是",
+            "有意思的是"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "zh": "方法",
+      "keywords": [
+        "研究方法",
+        "怎么做",
+        "做法",
+        "过程",
+        "调研",
+        "调查",
+        "方法论",
+        "引出方法",
+        "实验",
+        "步骤",
+        "methodology"
+      ],
+      "entries": [
+        {
+          "id": "method-01",
+          "en": "To answer that question,",
+          "zh": "为了回答这个问题，…",
+          "usage": "从研究问题过渡到方法",
+          "example": "To answer that question, we interviewed twelve students.",
+          "exampleZh": "为了回答这个问题，我们访谈了十二名学生。",
+          "keywords": [
+            "如何回答",
+            "回答研究问题",
+            "引出方法"
+          ]
+        },
+        {
+          "id": "method-02",
+          "en": "Here's how we tested it.",
+          "zh": "我们是这样测试的。",
+          "usage": "下一句讲测试步骤",
+          "example": "Here's how we tested it. Each person tried both layouts.",
+          "exampleZh": "我们是这样测试的。每个人都试用了两种布局。",
+          "keywords": [
+            "测试"
+          ]
+        },
+        {
+          "id": "method-03",
+          "en": "We began by",
+          "zh": "我们先…",
+          "usage": "说明第一步，接动词的 -ing 形式",
+          "example": "We began by mapping the busiest routes on campus.",
+          "exampleZh": "我们先画出了校园里最繁忙的几条路线。",
+          "keywords": [
+            "第一步"
+          ]
+        },
+        {
+          "id": "method-04",
+          "en": "We then compared",
+          "zh": "然后我们比较了…",
+          "usage": "接对象，可用 with 连接另一方",
+          "example": "We then compared the estimates with the actual counts.",
+          "exampleZh": "然后我们比较了估算值和实际统计值。",
+          "keywords": [
+            "然后",
+            "比较"
+          ]
+        },
+        {
+          "id": "method-05",
+          "en": "For each participant, we recorded",
+          "zh": "我们为每位参与者记录了…",
+          "usage": "说清楚测量了什么",
+          "example": "For each participant, we recorded the time it took to finish the task.",
+          "exampleZh": "我们记录了每位参与者完成任务所用的时间。",
+          "keywords": [
+            "测量"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "zh": "引用",
+      "keywords": [
+        "依据",
+        "根据",
+        "引用文献",
+        "文献",
+        "前人研究",
+        "证据",
+        "引用数据",
+        "来源",
+        "研究表明",
+        "参考文献",
+        "引入文献"
+      ],
+      "entries": [
+        {
+          "id": "evidence-01",
+          "en": "According to",
+          "zh": "根据…",
+          "usage": "接具体来源和逗号，再说内容",
+          "example": "According to the campus survey, half the respondents walk to class.",
+          "exampleZh": "根据校园调查，一半的受访者步行上课。",
+          "keywords": []
+        },
+        {
+          "id": "evidence-02",
+          "en": "Previous studies have found that",
+          "zh": "以往的研究发现…",
+          "usage": "概括已有发现，记得给出处",
+          "example": "Previous studies have found that students use these rooms in different ways.",
+          "exampleZh": "以往的研究发现，学生使用这些房间的方式各不相同。",
+          "keywords": [
+            "文献综述"
+          ]
+        },
+        {
+          "id": "evidence-03",
+          "en": "In the study we just discussed,",
+          "zh": "在刚才谈到的研究中，…",
+          "usage": "接作者的做法或发现",
+          "example": "In the study we just discussed, the authors used weekly diaries.",
+          "exampleZh": "在刚才谈到的研究中，作者采用了每周日记的形式。",
+          "keywords": [
+            "上文"
+          ]
+        },
+        {
+          "id": "evidence-04",
+          "en": "Our evidence comes from",
+          "zh": "我们的依据来自…",
+          "usage": "接资料来源",
+          "example": "Our evidence comes from two sets of interviews.",
+          "exampleZh": "我们的依据来自两组访谈。",
+          "keywords": []
+        },
+        {
+          "id": "evidence-05",
+          "en": "This is consistent with",
+          "zh": "这与…一致",
+          "usage": "说明结果相符，接已有发现",
+          "example": "This is consistent with what students told us last term.",
+          "exampleZh": "这与学生上学期告诉我们的情况一致。",
+          "keywords": [
+            "一致",
+            "支持"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "visual",
+      "zh": "图表",
+      "keywords": [
+        "如图",
+        "看图",
+        "展示图表",
+        "看这个图",
+        "看一下图",
+        "引出图表",
+        "图片",
+        "图示",
+        "图中",
+        "可以看出",
+        "数据",
+        "展示数据",
+        "引出数据",
+        "chart",
+        "graph",
+        "data"
+      ],
+      "entries": [
+        {
+          "id": "visual-01",
+          "en": "Let's take a look at",
+          "zh": "我们来看看…",
+          "usage": "接图、表或一组数据",
+          "example": "Let's take a look at this chart.",
+          "exampleZh": "我们来看看这张图。",
+          "keywords": [
+            "引出",
+            "如图所示",
+            "看一下",
+            "引出图表",
+            "看数据",
+            "来看数据",
+            "展示数据",
+            "数据",
+            "data"
+          ]
+        },
+        {
+          "id": "visual-02",
+          "en": "As you can see here,",
+          "zh": "大家可以看到，…",
+          "usage": "指向当前画面，接完整句",
+          "example": "As you can see here, the two lines cross in April.",
+          "exampleZh": "大家可以看到，两条线在四月交叉。",
+          "keywords": [
+            "如图所示",
+            "如你所见",
+            "你可以看到",
+            "可以看到",
+            "如图",
+            "看图"
+          ]
+        },
+        {
+          "id": "visual-03",
+          "en": "The horizontal axis shows",
+          "zh": "横轴表示…",
+          "usage": "解释横轴",
+          "example": "The horizontal axis shows the time of day.",
+          "exampleZh": "横轴表示一天中的时间。",
+          "keywords": [
+            "横轴",
+            "x轴"
+          ]
+        },
+        {
+          "id": "visual-04",
+          "en": "The vertical axis shows",
+          "zh": "纵轴表示…",
+          "usage": "解释纵轴",
+          "example": "The vertical axis shows the number of visitors.",
+          "exampleZh": "纵轴表示到访人数。",
+          "keywords": [
+            "纵轴",
+            "y轴"
+          ]
+        },
+        {
+          "id": "visual-05",
+          "en": "If you look at the left side,",
+          "zh": "如果看左边，…",
+          "usage": "接想让观众注意的内容",
+          "example": "If you look at the left side, you'll see the original layout.",
+          "exampleZh": "如果看左边，大家会看到原来的布局。",
+          "keywords": [
+            "左边",
+            "看左边"
+          ]
+        },
+        {
+          "id": "visual-06",
+          "en": "Notice how",
+          "zh": "请注意…是怎样的",
+          "usage": "引导听众观察变化，接陈述语序",
+          "example": "Notice how the gap widens after lunch.",
+          "exampleZh": "请注意午饭后差距是怎样拉大的。",
+          "keywords": [
+            "注意看",
+            "变化"
+          ]
+        },
+        {
+          "id": "visual-07",
+          "en": "The bars represent",
+          "zh": "这些柱子代表…",
+          "usage": "解释柱状图",
+          "example": "The bars represent the number of bookings per day.",
+          "exampleZh": "这些柱子代表每天的预约次数。",
+          "keywords": [
+            "柱状图"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "findings",
+      "zh": "结果",
+      "keywords": [
+        "研究结果",
+        "发现",
+        "数据结果",
+        "结果表明",
+        "我们发现",
+        "主要发现",
+        "调查结果",
+        "引出结果",
+        "findings"
+      ],
+      "entries": [
+        {
+          "id": "findings-01",
+          "en": "Here's what we found.",
+          "zh": "我们有以下发现。",
+          "usage": "停一句，再说结果",
+          "example": "Here's what we found. Most requests came in after lunch.",
+          "exampleZh": "我们有以下发现。大多数请求来自午饭后。",
+          "keywords": []
+        },
+        {
+          "id": "findings-02",
+          "en": "We found that",
+          "zh": "我们发现…",
+          "usage": "接具体发现",
+          "example": "We found that the two groups spent about the same amount of time on the task.",
+          "exampleZh": "我们发现，两组完成任务花的时间差不多。",
+          "keywords": []
+        },
+        {
+          "id": "findings-03",
+          "en": "What stands out is",
+          "zh": "最突出的是…",
+          "usage": "接显眼的差异或现象",
+          "example": "What stands out is the sharp drop on Friday.",
+          "exampleZh": "最突出的是周五的急剧下降。",
+          "keywords": [
+            "明显",
+            "突出"
+          ]
+        },
+        {
+          "id": "findings-04",
+          "en": "The results show that",
+          "zh": "结果显示…",
+          "usage": "陈述数据直接显示的现象",
+          "example": "The results show that both groups finished early.",
+          "exampleZh": "结果显示，两组都提前完成了任务。",
+          "keywords": [
+            "数据显示"
+          ]
+        },
+        {
+          "id": "findings-05",
+          "en": "The most surprising finding was",
+          "zh": "最出人意料的发现是…",
+          "usage": "接名词或从句",
+          "example": "The most surprising finding was that the busiest room was also the quietest.",
+          "exampleZh": "最出人意料的发现是，使用最频繁的房间也最安静。",
+          "keywords": [
+            "惊讶",
+            "意外"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trends",
+      "zh": "趋势",
+      "keywords": [
+        "变化",
+        "描述数据",
+        "数据变化",
+        "走势"
+      ],
+      "entries": [
+        {
+          "id": "trends-01",
+          "en": "We saw a rise in",
+          "zh": "我们看到…有所增加",
+          "usage": "接上升的指标",
+          "example": "We saw a rise in evening visits.",
+          "exampleZh": "我们看到晚间到访次数有所增加。",
+          "keywords": [
+            "上升",
+            "增加",
+            "增长"
+          ]
+        },
+        {
+          "id": "trends-02",
+          "en": "There was a drop in",
+          "zh": "…有所下降",
+          "usage": "接下降的指标",
+          "example": "There was a drop in the number of late submissions.",
+          "exampleZh": "迟交次数有所下降。",
+          "keywords": [
+            "下降",
+            "减少"
+          ]
+        },
+        {
+          "id": "trends-03",
+          "en": "The figure rose from",
+          "zh": "这个数字从…升到…",
+          "usage": "接起点，再用 to 接终点",
+          "example": "The figure rose from ten to sixteen in one week.",
+          "exampleZh": "这个数字在一周内从十升到了十六。",
+          "keywords": [
+            "上升",
+            "增长",
+            "从",
+            "增长"
+          ]
+        },
+        {
+          "id": "trends-04",
+          "en": "The number fell by",
+          "zh": "这个数字下降了…",
+          "usage": "by 后接降幅，接终值用 to",
+          "example": "The number fell by about a third.",
+          "exampleZh": "这个数字下降了大约三分之一。",
+          "keywords": [
+            "下降",
+            "降幅",
+            "减少"
+          ]
+        },
+        {
+          "id": "trends-05",
+          "en": "The figure stayed close to",
+          "zh": "这个数字一直在…左右",
+          "usage": "接稳定值",
+          "example": "The figure stayed close to fifty throughout the week.",
+          "exampleZh": "这个数字整周都在五十左右。",
+          "keywords": [
+            "持平",
+            "稳定",
+            "保持不变"
+          ]
+        },
+        {
+          "id": "trends-06",
+          "en": "The numbers fluctuated between",
+          "zh": "这些数字在…之间波动",
+          "usage": "用 and 连接上下限",
+          "example": "The numbers fluctuated between twenty and thirty.",
+          "exampleZh": "这些数字在二十到三十之间波动。",
+          "keywords": [
+            "波动"
+          ]
+        },
+        {
+          "id": "trends-07",
+          "en": "Just over half of",
+          "zh": "略多于一半的…",
+          "usage": "补上群体和谓语",
+          "example": "Just over half of the respondents chose the first option.",
+          "exampleZh": "略多于一半的受访者选择了第一项。",
+          "keywords": [
+            "一半",
+            "占比",
+            "比例",
+            "百分比"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "interpret",
+      "zh": "解读",
+      "keywords": [
+        "解释",
+        "分析",
+        "分析结果",
+        "这说明",
+        "说明",
+        "表明",
+        "这意味着",
+        "这表明",
+        "推断",
+        "如何理解",
+        "意味着"
+      ],
+      "entries": [
+        {
+          "id": "interpret-01",
+          "en": "This suggests that",
+          "zh": "这表明…可能…",
+          "usage": "根据迹象推断，不能据此断定因果",
+          "example": "This suggests that students may need more flexible study hours.",
+          "exampleZh": "这提示我们，学生可能需要更灵活的学习时间。",
+          "keywords": [
+            "所以",
+            "说明了"
+          ]
+        },
+        {
+          "id": "interpret-02",
+          "en": "One possible explanation is that",
+          "zh": "一种可能的解释是…",
+          "usage": "提出尚未证实的原因",
+          "example": "One possible explanation is that students had more time on Fridays.",
+          "exampleZh": "一种可能的解释是，学生周五的空闲时间更多。",
+          "keywords": [
+            "可能的原因",
+            "原因"
+          ]
+        },
+        {
+          "id": "interpret-03",
+          "en": "How should we interpret this?",
+          "zh": "我们该如何理解这一点？",
+          "usage": "先问再解释",
+          "example": "How should we interpret this? One possibility is that the new signs helped.",
+          "exampleZh": "我们该如何理解这一点？一种可能是新标牌起了作用。",
+          "keywords": [
+            "怎么理解"
+          ]
+        },
+        {
+          "id": "interpret-04",
+          "en": "What this means for students is that",
+          "zh": "这对学生来说意味着…",
+          "usage": "说明对特定人群的影响",
+          "example": "What this means for students is that they can plan their week in advance.",
+          "exampleZh": "这对学生来说意味着，他们可以提前安排一周的时间。",
+          "keywords": [
+            "影响",
+            "意义"
+          ]
+        },
+        {
+          "id": "interpret-05",
+          "en": "Taken together, these results suggest",
+          "zh": "综合来看，这些结果提示…",
+          "usage": "把多项发现放在一起，语气保留",
+          "example": "Taken together, these results suggest a link between timing and attendance.",
+          "exampleZh": "综合来看，这些结果提示时间安排与出席情况可能有关。",
+          "keywords": [
+            "综合来看",
+            "总体"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "zh": "局限",
+      "keywords": [
+        "局限性",
+        "不足",
+        "限制",
+        "问题",
+        "研究局限",
+        "缺点",
+        "需要注意",
+        "注意事项",
+        "保留",
+        "谨慎"
+      ],
+      "entries": [
+        {
+          "id": "limits-01",
+          "en": "One limitation is that",
+          "zh": "一个局限是…",
+          "usage": "说明研究的边界",
+          "example": "One limitation is that we only surveyed one class.",
+          "exampleZh": "一个局限是，我们只调查了一个班。",
+          "keywords": []
+        },
+        {
+          "id": "limits-02",
+          "en": "We should be careful about",
+          "zh": "我们需要谨慎对待…",
+          "usage": "接名词或动词的 -ing 形式",
+          "example": "We should be careful about applying this result to other schools.",
+          "exampleZh": "把这一结果应用到其他学校时，我们需要保持谨慎。",
+          "keywords": [
+            "小心"
+          ]
+        },
+        {
+          "id": "limits-03",
+          "en": "It's too early to say whether",
+          "zh": "现在还很难说是否…",
+          "usage": "暂时无法确定，接陈述语序",
+          "example": "It's too early to say whether this pattern will last.",
+          "exampleZh": "现在还很难说这种规律能否持续。",
+          "keywords": [
+            "不确定",
+            "暂时"
+          ]
+        },
+        {
+          "id": "limits-04",
+          "en": "We can't rule out",
+          "zh": "我们无法排除…",
+          "usage": "接其他可能的解释",
+          "example": "We can't rule out the possibility that timing played a role.",
+          "exampleZh": "我们无法排除时间安排也有影响的可能。",
+          "keywords": [
+            "不能排除"
+          ]
+        },
+        {
+          "id": "limits-05",
+          "en": "These results alone can't tell us",
+          "zh": "仅凭这些结果无法判断…",
+          "usage": "接未能回答的问题",
+          "example": "These results alone can't tell us whether one change caused the other.",
+          "exampleZh": "仅凭这些结果，我们无法判断一个变化是否导致了另一个变化。",
+          "keywords": [
+            "因果",
+            "因果关系"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recommend",
+      "zh": "建议",
+      "keywords": [
+        "提出建议",
+        "建议做法",
+        "解决办法",
+        "解决方案",
+        "对策",
+        "改进",
+        "建议是",
+        "怎么办",
+        "提议"
+      ],
+      "entries": [
+        {
+          "id": "recommend-01",
+          "en": "Our suggestion is to",
+          "zh": "我们的建议是…",
+          "usage": "说出具体行动，接动词原形",
+          "example": "Our suggestion is to keep one room open until ten.",
+          "exampleZh": "我们的建议是留一间房开放到十点。",
+          "keywords": []
+        },
+        {
+          "id": "recommend-02",
+          "en": "A practical first step would be to",
+          "zh": "切实可行的第一步是…",
+          "usage": "给出容易开始的做法",
+          "example": "A practical first step would be to test the idea with one class.",
+          "exampleZh": "切实可行的第一步是先在一个班试试。",
+          "keywords": [
+            "第一步"
+          ]
+        },
+        {
+          "id": "recommend-03",
+          "en": "We could start by",
+          "zh": "我们可以先…",
+          "usage": "委婉建议，接动词的 -ing 形式",
+          "example": "We could start by changing the signs at the entrance.",
+          "exampleZh": "我们可以先换掉入口处的标牌。",
+          "keywords": [
+            "我们可以"
+          ]
+        },
+        {
+          "id": "recommend-04",
+          "en": "Based on these findings, we suggest",
+          "zh": "根据这些发现，我们建议…",
+          "usage": "接动词的 -ing 形式或名词",
+          "example": "Based on these findings, we suggest adding an evening session.",
+          "exampleZh": "根据这些发现，我们建议增设一场晚间活动。",
+          "keywords": [
+            "根据结果"
+          ]
+        },
+        {
+          "id": "recommend-05",
+          "en": "One way to address this is to",
+          "zh": "解决这个问题的一个办法是…",
+          "usage": "接动词原形",
+          "example": "One way to address this is to let students change their booking.",
+          "exampleZh": "解决这个问题的一个办法是允许学生更改预约。",
+          "keywords": [
+            "提出方案",
+            "提出解决方案"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "future",
+      "zh": "展望",
+      "keywords": [
+        "下一步",
+        "未来",
+        "未来方向",
+        "后续",
+        "后续研究",
+        "将来",
+        "今后",
+        "未来研究"
+      ],
+      "entries": [
+        {
+          "id": "future-01",
+          "en": "Our next step is to",
+          "zh": "我们的下一步是…",
+          "usage": "接具体计划",
+          "example": "Our next step is to test the design on smaller screens.",
+          "exampleZh": "我们的下一步是在小屏幕上测试这个设计。",
+          "keywords": []
+        },
+        {
+          "id": "future-02",
+          "en": "In future work, we'd like to",
+          "zh": "在后续研究中，我们想…",
+          "usage": "接动词原形",
+          "example": "In future work, we'd like to include students from other campuses.",
+          "exampleZh": "在后续研究中，我们想邀请其他校区的学生参加。",
+          "keywords": []
+        },
+        {
+          "id": "future-03",
+          "en": "One question remains.",
+          "zh": "还有一个问题没解决。",
+          "usage": "保留一个开放问题",
+          "example": "One question remains. Will the change last beyond exam week?",
+          "exampleZh": "还有一个问题没解决。考试周结束后，这种变化能持续吗？",
+          "keywords": [
+            "未解决的问题"
+          ]
+        },
+        {
+          "id": "future-04",
+          "en": "It would be worth exploring",
+          "zh": "值得进一步探究的是…",
+          "usage": "接名词或间接问句",
+          "example": "It would be worth exploring whether this works in larger classes.",
+          "exampleZh": "值得进一步探究的是，这个办法在大班中是否有效。",
+          "keywords": [
+            "值得研究"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "recap",
+      "zh": "总结",
+      "keywords": [
+        "综上",
+        "综上所述",
+        "总而言之",
+        "总的来说",
+        "总之",
+        "概括",
+        "总体来说",
+        "简单总结",
+        "小结",
+        "总结一下",
+        "收束",
+        "总体来看",
+        "summary"
+      ],
+      "entries": [
+        {
+          "id": "recap-01",
+          "en": "To sum up,",
+          "zh": "总结一下，…",
+          "usage": "简洁收束，接完整句",
+          "example": "To sum up, students wanted more control over their schedules.",
+          "exampleZh": "总结一下，学生希望能更自主地安排时间。",
+          "keywords": [
+            "总之"
+          ]
+        },
+        {
+          "id": "recap-02",
+          "en": "In short,",
+          "zh": "简而言之，…",
+          "usage": "用一句话浓缩要点",
+          "example": "In short, timing matters.",
+          "exampleZh": "简而言之，时机很重要。",
+          "keywords": [
+            "简而言之"
+          ]
+        },
+        {
+          "id": "recap-03",
+          "en": "Overall,",
+          "zh": "总体来看，…",
+          "usage": "概括整体趋势",
+          "example": "Overall, both groups preferred the shorter task.",
+          "exampleZh": "总体来看，两组都偏好较短的任务。",
+          "keywords": [
+            "整体",
+            "总体"
+          ]
+        },
+        {
+          "id": "recap-04",
+          "en": "Let's recap what we've seen so far.",
+          "zh": "我们回顾一下到目前为止的内容。",
+          "usage": "适合中段小结",
+          "example": "Let's recap what we've seen so far. We've covered cost and access.",
+          "exampleZh": "我们回顾一下到目前为止的内容。我们已经讲过了成本和使用便利性。",
+          "keywords": [
+            "回顾",
+            "目前为止"
+          ]
+        },
+        {
+          "id": "recap-05",
+          "en": "To wrap up,",
+          "zh": "最后做个总结，…",
+          "usage": "自然收尾",
+          "example": "To wrap up, let me return to our opening question.",
+          "exampleZh": "最后做个总结，让我回到开场的问题。",
+          "keywords": [
+            "收尾"
+          ]
+        },
+        {
+          "id": "recap-06",
+          "en": "In conclusion,",
+          "zh": "综上所述，…",
+          "usage": "正式收束",
+          "example": "In conclusion, the pilot gave us a starting point for a larger study.",
+          "exampleZh": "综上所述，这次试点为更大规模的研究提供了起点。",
+          "keywords": [
+            "结论"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "takeaway",
+      "zh": "结论",
+      "keywords": [
+        "要点",
+        "核心信息",
+        "启示",
+        "结论是",
+        "想让大家记住",
+        "主要结论",
+        "重点",
+        "takeaway"
+      ],
+      "entries": [
+        {
+          "id": "takeaway-01",
+          "en": "The main takeaway is that",
+          "zh": "最值得记住的一点是…",
+          "usage": "接核心结论",
+          "example": "The main takeaway is that a longer session doesn't guarantee more practice.",
+          "exampleZh": "最值得记住的一点是，时间更长并不保证练习更多。",
+          "keywords": []
+        },
+        {
+          "id": "takeaway-02",
+          "en": "If you remember one thing from today,",
+          "zh": "如果今天只记住一点，…",
+          "usage": "接希望听众记住的内容",
+          "example": "If you remember one thing from today, remember to test the idea with real users.",
+          "exampleZh": "如果今天只记住一点，请记住要让真实用户试一试。",
+          "keywords": []
+        },
+        {
+          "id": "takeaway-03",
+          "en": "What can we learn from this?",
+          "zh": "我们能从中学到什么？",
+          "usage": "用问句引出启示",
+          "example": "What can we learn from this? A small change in timing can make a difference.",
+          "exampleZh": "我们能从中学到什么？时间上的微调也可能带来变化。",
+          "keywords": [
+            "意义"
+          ]
+        },
+        {
+          "id": "takeaway-04",
+          "en": "That brings us back to",
+          "zh": "这让我们回到…",
+          "usage": "呼应开场，接最初的问题",
+          "example": "That brings us back to the question we asked at the start.",
+          "exampleZh": "这让我们回到一开始提出的问题。",
+          "keywords": [
+            "首尾呼应",
+            "回到开头"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "zh": "结束",
+      "keywords": [
+        "结尾",
+        "收尾",
+        "结束语",
+        "致谢",
+        "谢谢",
+        "感谢",
+        "感谢聆听",
+        "谢谢大家",
+        "结束演讲"
+      ],
+      "entries": [
+        {
+          "id": "closing-01",
+          "en": "That brings us to the end of our talk.",
+          "zh": "我们的演讲就到这里。",
+          "usage": "小组展示正式收尾",
+          "example": "That brings us to the end of our talk. We'd love to hear your questions.",
+          "exampleZh": "我们的演讲就到这里。欢迎大家提问。",
+          "keywords": []
+        },
+        {
+          "id": "closing-02",
+          "en": "That's all from me.",
+          "zh": "我这部分就讲到这里。",
+          "usage": "个人部分收尾，可接交接句",
+          "example": "That's all from me. Over to you, Mia.",
+          "exampleZh": "我这部分就讲到这里。交给你了，Mia。",
+          "keywords": [
+            "我的部分"
+          ]
+        },
+        {
+          "id": "closing-03",
+          "en": "Thank you for listening.",
+          "zh": "谢谢大家聆听。",
+          "usage": "直接致谢",
+          "example": "Thank you for listening. I'd love to hear how you would tackle this problem.",
+          "exampleZh": "谢谢大家聆听。我很想听听你们会怎么解决这个问题。",
+          "keywords": []
+        },
+        {
+          "id": "closing-04",
+          "en": "Before I finish, I'd like to thank",
+          "zh": "结束前，我想感谢…",
+          "usage": "接具体人员或团队",
+          "example": "Before I finish, I'd like to thank everyone who took part in the interviews.",
+          "exampleZh": "结束前，我想感谢所有参与访谈的人。",
+          "keywords": [
+            "感谢团队"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "questions",
+      "zh": "提问",
+      "keywords": [
+        "问答",
+        "邀请提问",
+        "还有问题吗",
+        "有没有问题",
+        "欢迎提问",
+        "问观众",
+        "互动",
+        "提问环节",
+        "观众提问",
+        "q&a",
+        "qa",
+        "questions"
+      ],
+      "entries": [
+        {
+          "id": "questions-01",
+          "en": "What questions do you have?",
+          "zh": "大家有什么问题？",
+          "usage": "开放式邀请提问",
+          "example": "What questions do you have? We can go back to any of the charts.",
+          "exampleZh": "大家有什么问题？我们可以翻回去看任何一张图。",
+          "keywords": []
+        },
+        {
+          "id": "questions-02",
+          "en": "We'd be happy to take questions now.",
+          "zh": "现在我们很乐意回答大家的问题。",
+          "usage": "小组进入问答环节",
+          "example": "We'd be happy to take questions now. We have about five minutes left.",
+          "exampleZh": "现在我们很乐意回答大家的问题。我们还剩大约五分钟。",
+          "keywords": []
+        },
+        {
+          "id": "questions-03",
+          "en": "By a show of hands,",
+          "zh": "请大家举手示意，…",
+          "usage": "接适合举手回答的问题",
+          "example": "By a show of hands, how many of you study on the bus?",
+          "exampleZh": "在座有多少人会在公交车上学习？请举手示意。",
+          "keywords": [
+            "举手",
+            "举手互动"
+          ]
+        },
+        {
+          "id": "questions-04",
+          "en": "I'd love to hear your thoughts on",
+          "zh": "我很想听听大家对…的看法",
+          "usage": "接讨论话题",
+          "example": "I'd love to hear your thoughts on how we could improve the design.",
+          "exampleZh": "我很想听听大家对如何改进设计的看法。",
+          "keywords": [
+            "讨论",
+            "征求意见"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "answer",
+      "zh": "回答",
+      "keywords": [
+        "回答问题",
+        "回应",
+        "答疑",
+        "谢谢提问",
+        "回答提问",
+        "回答观众",
+        "答问",
+        "问答环节"
+      ],
+      "entries": [
+        {
+          "id": "answer-01",
+          "en": "Thanks for asking.",
+          "zh": "谢谢你提出这个问题。",
+          "usage": "回应提问后继续回答",
+          "example": "Thanks for asking. We chose that site because it's close to campus.",
+          "exampleZh": "谢谢你提出这个问题。我们选择那个地点是因为它离校园很近。",
+          "keywords": [
+            "谢谢你的问题"
+          ]
+        },
+        {
+          "id": "answer-02",
+          "en": "If I understood you correctly,",
+          "zh": "如果我没理解错的话，…",
+          "usage": "先复述问题",
+          "example": "If I understood you correctly, you're asking how we chose the participants.",
+          "exampleZh": "如果我没理解错的话，你是想问我们如何挑选参与者。",
+          "keywords": [
+            "确认问题",
+            "澄清问题"
+          ]
+        },
+        {
+          "id": "answer-03",
+          "en": "Could you say a little more about",
+          "zh": "能请你再具体说说…吗？",
+          "usage": "请对方澄清，后接内容和问号",
+          "example": "Could you say a little more about what you mean by access?",
+          "exampleZh": "你说的使用权限具体指什么，能再解释一下吗？",
+          "keywords": [
+            "没听懂",
+            "追问"
+          ]
+        },
+        {
+          "id": "answer-04",
+          "en": "The short answer is",
+          "zh": "简单来说，答案是…",
+          "usage": "先回答，再给依据",
+          "example": "The short answer is yes, with one condition.",
+          "exampleZh": "简单来说，答案是肯定的，但有一个条件。",
+          "keywords": [
+            "简短回答"
+          ]
+        },
+        {
+          "id": "answer-05",
+          "en": "We haven't tested that yet.",
+          "zh": "我们还没测试过这一点。",
+          "usage": "说明暂时无法回答的范围",
+          "example": "We haven't tested that yet. We'd need another trial to find out.",
+          "exampleZh": "我们还没测试过这一点。需要再做一次试验才能知道。",
+          "keywords": [
+            "不知道",
+            "尚未研究"
+          ]
+        },
+        {
+          "id": "answer-06",
+          "en": "I'll let my teammate take that one.",
+          "zh": "这道问题请我的队友来回答。",
+          "usage": "把提问转给队友",
+          "example": "I'll let my teammate take that one. Sam, could you explain how we picked the sample?",
+          "exampleZh": "这道问题请我的队友来回答。Sam，你能解释一下我们是如何选取样本的吗？",
+          "keywords": [
+            "交给队友回答",
+            "转交问题"
+          ]
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "id": "command-slide",
+      "kind": "slide",
+      "en": "Next slide",
+      "zh": "开始下一页讲稿",
+      "keywords": [
+        "slide",
+        "slides",
+        "next",
+        "切slide",
+        "切页",
+        "下页",
+        "下一页",
+        "翻页",
+        "换页",
+        "切换幻灯片",
+        "切幻灯片"
+      ]
+    },
+    {
+      "id": "command-show-data",
+      "kind": "cue",
+      "en": "Show data",
+      "zh": "展示数据",
+      "keywords": [
+        "show",
+        "data",
+        "chart",
+        "graph",
+        "图表",
+        "展示数据",
+        "数据",
+        "图",
+        "看图"
+      ]
+    },
+    {
+      "id": "command-slow-down",
+      "kind": "cue",
+      "en": "Slow down",
+      "zh": "放慢语速",
+      "keywords": [
+        "slow",
+        "slower",
+        "慢",
+        "放慢",
+        "慢一点",
+        "慢点",
+        "减速",
+        "语速",
+        "放慢语速"
+      ]
+    },
+    {
+      "id": "command-smile",
+      "kind": "cue",
+      "en": "Smile",
+      "zh": "微笑",
+      "keywords": [
+        "smile",
+        "笑",
+        "微笑",
+        "笑一下"
+      ]
+    },
+    {
+      "id": "command-pause",
+      "kind": "cue",
+      "en": "Pause",
+      "zh": "停顿",
+      "keywords": [
+        "pause",
+        "wait",
+        "停",
+        "停顿",
+        "暂停"
+      ]
+    },
+    {
+      "id": "command-look",
+      "kind": "cue",
+      "en": "Look at the audience",
+      "zh": "看向听众",
+      "keywords": [
+        "look",
+        "audience",
+        "eye",
+        "contact",
+        "看观众",
+        "抬头",
+        "观众",
+        "眼神",
+        "听众",
+        "看向听众"
+      ]
+    },
+    {
+      "id": "command-hand-over",
+      "kind": "cue",
+      "en": "Hand over",
+      "zh": "交给队友",
+      "keywords": [
+        "handover",
+        "hand",
+        "交接",
+        "交棒",
+        "交给",
+        "换人",
+        "交给队友"
+      ]
+    },
+    {
+      "id": "command-the-end",
+      "kind": "ending",
+      "en": "THE END.",
+      "zh": "剧终",
+      "keywords": [
+        "theend",
+        "end",
+        "结尾",
+        "结束",
+        "谢幕",
+        "完结"
+      ]
+    }
+  ]
+}

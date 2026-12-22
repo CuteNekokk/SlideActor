@@ -1,0 +1,83 @@
+name: Build SlideActor preview
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: slideactor-preview
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: myscript-studio
+
+jobs:
+  preview:
+    if: github.event.repository.private == true
+    name: ${{ matrix.name }}
+    timeout-minutes: 45
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2025
+            name: Windows x64 and offline HTML
+            target: windows
+          - os: macos-15
+            name: Mac universal
+            target: macos
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Install locked web dependencies
+        run: npm ci --no-fund --no-audit
+      - name: Build offline editor
+        run: npm run build:preview
+      - name: Test scripts, phrases, library transfers and recovery
+        run: npm run test:preview
+      - name: Prepare Rust targets
+        shell: bash
+        run: |
+          rustup toolchain install stable --profile minimal --no-self-update
+          rustup override set stable
+          rustc --version
+          if [[ "$RUNNER_OS" == "macOS" ]]; then
+            rustup target add x86_64-apple-darwin aarch64-apple-darwin
+          fi
+      - name: Test and package Windows
+        if: matrix.target == 'windows'
+        run: node scripts/windows.mjs --test
+      - name: Test and package macOS
+        if: matrix.target == 'macos'
+        run: node scripts/macos.mjs --test
+      - name: Store Windows app
+        if: matrix.target == 'windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: downloads/SlideActor.exe
+          retention-days: 7
+          if-no-files-found: error
+          archive: false
+      - name: Store offline HTML
+        if: matrix.target == 'windows'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: downloads/SlideActor-HTML.zip
+          retention-days: 7
+          if-no-files-found: error
+          archive: false
+      - name: Store Mac disk image
+        if: matrix.target == 'macos'
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: downloads/SlideActor.dmg
+          retention-days: 7
+          if-no-files-found: error
+          archive: false

@@ -1,0 +1,151 @@
+/* Use the same paper, type and fields at all three scales. */
+#ms-studio .ms-shell{--cover-font:"MS Courier","Courier New","Songti SC","SimSun",monospace}
+#ms-studio .hm-behind{position:absolute;inset:0;visibility:hidden;pointer-events:none}
+#ms-studio .hm-header .hm-brand{display:flex;align-items:center}
+#ms-studio .hm-header .hm-brand strong{display:block}
+#ms-studio .hm-header .ms-lang{right:12px}
+#ms-studio .ms-brand .sa-mark{width:1.36em;height:1.36em;stroke:none}
+#ms-studio .hm-storage-note{margin:2.4em 0 0;color:#666863;max-width:65ch;font-size:clamp(12px,.82em,14px);line-height:1.55}
+#ms-studio .hm-header .ms-save{margin-left:6px}
+#ms-studio .ms-storage{right:12px;top:calc(100% + 6px);width:min(328px,calc(100% - 24px));padding:10px 16px 14px;max-height:calc(100dvh - 120px);overflow:auto}
+#ms-studio .ms-storage .ms-heading{font-size:15px}
+#ms-studio .ms-storage-actions{padding:6px 0;border-bottom:1px solid var(--edge);margin:0 -5px}
+#ms-studio .ms-storage-actions .ms-btn{display:flex;justify-content:flex-start;width:100%;gap:10px;min-height:38px}
+#ms-studio .ms-storage p{font-size:13px;color:var(--soft);margin:10px 0 0;line-height:1.48}
+#ms-studio .ms-storage p[role=status]{color:#973315}
+#ms-studio .ms-review{padding:12px 0 0}
+#ms-studio .ms-review .ms-heading{margin-top:18px;font-size:14px}
+#ms-studio .ms-review .ms-heading .ms-btn{margin:0}
+@container (max-width:510px){
+ #ms-studio .ms-archive span{display:none}
+ #ms-studio .hm-header .ms-actions{margin-left:auto}
+}
+@container (max-width:368px){
+ #ms-studio .hm-header .ms-save span{display:none}
+}
+#ms-studio .hm-scroll{background:#f5f5f3;width:100%;overflow:auto;scrollbar-width:thin;scrollbar-color:#c6c6c4 transparent;overscroll-behavior:contain}
+#ms-studio .hm-library{margin:0 auto;width:min(87%,1150px);padding:clamp(30px,4.2cqw,64px) 0 52px;font:460 clamp(14px,1.15cqw,16px)/1.35 var(--ui);letter-spacing:-.015em}
+#ms-studio :is(.hm-heading,.hm-controls,.hm-views,.hm-start-items,.hm-query,.hm-rowname,.hm-dates,.hm-next){display:flex;align-items:center}
+#ms-studio .hm-heading{justify-content:space-between;gap:14px;margin-bottom:clamp(24px,3.2cqw,42px)}
+#ms-studio .hm-heading h1{font:695 clamp(26px,3.14cqw,38px)/1.18 var(--ui);letter-spacing:-.05em;margin:0}
+#ms-studio .ms-cn .hm-heading h1{letter-spacing:-.015em;font-size:clamp(23px,2.95cqw,34px)}
+#ms-studio .hm-start-items{gap:10px}
+#ms-studio .hm-start-items .ms-btn{height:2.66em;gap:8px;padding-inline:1.05em;box-shadow:0 1px 2px #16161408;font-weight:530}
+#ms-studio .hm-open{background:#fefefd;border:1px solid #d6d6d3}
+#ms-studio .hm-new{background:#1c1c1c;color:#fff}
+#ms-studio .hm-new:enabled:hover{background:#383836}
+#ms-studio .hm-controls{gap:12px;font-size:.95em;margin-bottom:21px}
+#ms-studio .hm-sort{margin:0 auto 0 -.45em;gap:7px;font-weight:510}
+#ms-studio .hm-sort :is(svg:first-child){width:1.26em;height:1.26em}
+#ms-studio .hm-query{color:#6e6f6d;gap:8px;border:1px solid #d9d9d5;border-radius:7px;background:#ffffffa8;padding:0 10px;height:2.62em;width:clamp(170px,22cqw,265px)}
+#ms-studio .hm-query:focus-within{outline:1px solid #858585;background:white}
+#ms-studio .hm-query input{width:100%;outline:0;color:var(--text);font-weight:430}
+#ms-studio .hm-query input::placeholder{color:#747572}
+#ms-studio .hm-query .ms-btn{padding:0;min-width:20px;min-height:22px}
+#ms-studio .hm-views{background:#e8e8e5;gap:2px;padding:3px;border-radius:8px}
+#ms-studio .hm-views .ms-btn{width:2.65em;color:#5d5f5b;min-height:2.18em;border-radius:5px}
+#ms-studio .hm-views [aria-pressed=true]{background:white;color:#151515;box-shadow:0 1px 3px #0002,0 0 0 1px #00000008}
+#ms-studio .hm-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(26px,3.4cqw,44px) clamp(18px,3.1cqw,54px)}
+#ms-studio .hm-entry{position:relative;text-align:left;display:block;color:#181916;width:100%;min-width:0}
+#ms-studio .hm-entry:focus-visible{outline-offset:6px;border-radius:3px}
+#ms-studio :is(.hm-thumbnail,.hm-page,.hm-spread-cover){container:cover / inline-size;position:relative;display:flex;flex-direction:column;min-width:0;color:#141413;background:#fff;box-shadow:0 0 0 1px #00000012,0 1px 3px #00000009,0 5px 12px #1d1d1810}
+#ms-studio .hm-thumbnail{aspect-ratio:8.5/11;transition:box-shadow .16s,transform .16s}
+#ms-studio .hm-grid .hm-entry:hover .hm-thumbnail{transform:translateY(-3px);box-shadow:0 0 0 1px #0002,0 3px 10px #0000000a,0 10px 22px #1d1d1815}
+#ms-studio .hm-caption,#ms-studio .hm-details{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ms-studio .hm-caption{margin:15px 0 3px;font-size:1.04em;font-weight:600;letter-spacing:-.025em}
+#ms-studio .hm-details{color:#676965;font-weight:425;font-size:.897em}
+#ms-studio .hm-details span{margin:0 .24em}
+#ms-studio .hm-list :is(.hm-entry,.hm-heads){display:grid;align-items:center;gap:1em;grid-template-columns:minmax(0,2.45fr) minmax(0,1.06fr) minmax(0,.93fr) minmax(0,1fr) 1.2em;border-bottom:1px solid #dedfdb;padding:1.44em 1em}
+#ms-studio .hm-list .hm-heads{font-size:.9em;font-weight:475;color:#666863;padding:0 1.11em .8em;gap:1.11em;grid-template-columns:minmax(0,2.45fr) minmax(0,1.06fr) minmax(0,.93fr) minmax(0,1fr) 1.33em}
+#ms-studio .hm-list .hm-entry:hover{background:#eaeae7}
+#ms-studio .hm-list .hm-entry>svg{visibility:hidden;color:#61625e}
+#ms-studio .hm-list .hm-entry:is(:hover,:focus-visible)>svg{visibility:visible}
+#ms-studio .hm-rowname{gap:12px}
+#ms-studio .hm-list :is(.hm-entry>span,.hm-rowname strong){overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ms-studio .hm-list .hm-rowname strong{font-weight:570;letter-spacing:-.02em}
+#ms-studio .hm-rowname svg{color:#52534f;width:1.46em;height:1.46em;stroke-width:1.54}
+#ms-studio :is(.hm-author,.hm-date,.hm-pos){color:#5e605d;font-size:.94em;font-weight:430}
+#ms-studio .hm-empty{border-top:1px solid #dededb;display:flex;align-items:center;justify-content:center;gap:12px;padding:7em 0;color:#737470}
+#ms-studio .hm-stage{position:relative;display:flex;justify-content:center;align-items:flex-start;width:100%;overflow:auto;scrollbar-width:thin;padding:22px 16px 30px}
+#ms-studio .hm-page{width:min(100%,var(--titleWidth,510px));box-shadow:0 0 0 1px #00000012,1px 2px 0 #fafaf9,1px 3px 0 #0002,2px 5px 0 #fff,2px 6px 0 #0001,0 9px 21px #22221e13,0 2px 5px #22221e0d}
+#ms-studio .hm-next{position:absolute;left:calc(50% + var(--titleWidth,510px)/2 + clamp(14px,3cqw,60px));top:min(50%,calc(var(--titleWidth,510px)*.65 + 22px));transform:translateY(-50%);padding:6px;gap:9px;font:510 14px/1 var(--ui);color:#535550}
+#ms-studio .hm-next span{display:grid;place-items:center;width:37px;height:37px;border-radius:50%;background:#fefefd;color:#1e1e1d;box-shadow:0 1px 5px #0000000b,0 0 0 1px #0000000b;transition:transform .18s}
+#ms-studio .hm-next:hover span{transform:translateX(3px)}
+#ms-studio .hm-covertext{flex:1;display:flex;align-items:center;justify-content:space-between;min-height:129.412cqw;flex-direction:column;gap:10cqw;padding:34.94cqw 0 18.3cqw;font:700 3.05cqw/1.22 var(--cover-font);letter-spacing:0}
+#ms-studio .hm-credits{display:flex;flex-direction:column;align-items:center;width:84%;text-align:center}
+#ms-studio .hm-manuscript-title{font-size:4.35cqw;font-weight:700;line-height:1.19;text-transform:uppercase;letter-spacing:.008em}
+#ms-studio .hm-by{font-size:3.05cqw;font-weight:400;margin-top:2.05cqw}
+#ms-studio .hm-byline{font-size:3.55cqw;margin-top:1.48cqw}
+#ms-studio .hm-imprint{margin-right:10.6cqw;align-self:flex-end;text-align:left;min-width:32%;max-width:72%;font:700 2.76cqw/1.32 var(--cover-font);letter-spacing:-.018em}
+#ms-studio .hm-imprint>span{display:block}
+#ms-studio .hm-dates{flex-wrap:wrap;gap:0 .47em}
+#ms-studio .hm-thumbnail .hm-covertext{min-height:0;padding:34cqw 0 15cqw;overflow:hidden}
+#ms-studio .hm-thumbnail .hm-manuscript-title{font-size:5.5cqw}
+#ms-studio .hm-thumbnail .hm-by{font-size:3.95cqw;margin-top:2.7cqw}
+#ms-studio .hm-thumbnail .hm-byline{font-size:4.55cqw;margin-top:1.72cqw}
+#ms-studio .hm-thumbnail .hm-imprint{font-size:3.27cqw;margin-right:8.8cqw}
+#ms-studio :is(.hm-thumbnail,.hm-spread-cover) :is(.hm-credits>*,.hm-imprint>span){display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;overflow-wrap:anywhere}
+#ms-studio :is(.hm-thumbnail,.hm-spread-cover) .hm-credits .hm-manuscript-title{-webkit-line-clamp:3}
+#ms-studio .hm-spread-cover .hm-covertext{min-height:0}
+#ms-studio .hm-field{display:grid;grid-template-columns:minmax(0,1fr);position:relative;max-width:100%;min-width:2ch;width:fit-content;cursor:text;white-space:pre-wrap;overflow-wrap:anywhere}
+#ms-studio .hm-field:before{content:attr(data-copy);grid-area:1/1;visibility:hidden;min-height:1em;padding:0 2px}
+#ms-studio .hm-field:after{content:"";position:absolute;inset:-2px -4px;border-radius:4px;pointer-events:none}
+#ms-studio .hm-field textarea{display:block;position:absolute;inset:0;overflow:hidden;resize:none;width:100%;height:100%;padding:0 2px;margin:0;border:none;border-radius:3px;box-shadow:none;background:transparent;text-align:inherit;white-space:inherit;overflow-wrap:inherit;word-break:inherit;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;caret-color:var(--text)}
+#ms-studio .hm-field textarea::placeholder{color:#8a8b87}
+#ms-studio .hm-editing .hm-field:after{box-shadow:0 0 0 1px #d5d6d6}
+#ms-studio .hm-field:hover:after{box-shadow:0 0 0 1px #c6c8ca}
+#ms-studio .hm-field textarea:focus{outline:1.5px solid #6495cb;outline-offset:2px}
+#ms-studio .hm-editing .hm-dates{margin-top:7px;row-gap:7px}
+@container (min-width:1280px){
+ #ms-studio .hm-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+}
+@container (max-width:860px){
+ #ms-studio .hm-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #ms-studio .hm-library{width:90%}
+}
+@container (max-width:745px){
+ #ms-studio .hm-edit span{display:none}
+}
+@container (max-width:665px){
+ #ms-studio .hm-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #ms-studio .hm-library{width:91%}
+ #ms-studio .hm-controls{gap:7px}
+ #ms-studio .hm-query{flex:auto;min-width:40px;width:150px}
+ #ms-studio .hm-list :is(.hm-heads,.hm-entry){grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);padding-inline:.3em}
+ #ms-studio .hm-list :is(.hm-heads,.hm-entry)>:nth-child(2),#ms-studio .hm-list .hm-entry>svg{display:none}
+ #ms-studio .hm-rowname{gap:6px}
+}
+@container (max-width:480px){
+ #ms-studio .hm-heading{align-items:flex-start;flex-wrap:wrap;gap:17px;margin-bottom:17px}
+ #ms-studio .hm-header.ms-top{display:flex;flex-wrap:nowrap;padding:3px 8px}
+ #ms-studio .hm-header .ms-project{width:auto;flex:auto}
+ #ms-studio .hm-heading h1{font-size:24px}
+ #ms-studio .hm-start-items{gap:6px}
+ #ms-studio .hm-start-items .ms-btn{padding-inline:9px;min-height:36px;font-size:13px}
+ #ms-studio .hm-controls{display:grid;grid-template-columns:1fr auto;row-gap:12px;margin-bottom:15px}
+ #ms-studio .hm-query{grid-area:1/1/2/3;width:auto}
+ #ms-studio .hm-caption{font-size:13px}
+ #ms-studio .hm-details{font-size:11px}
+ #ms-studio .hm-list :is(.hm-heads,.hm-entry){grid-template-columns:minmax(0,1fr) auto}
+ #ms-studio .hm-list :is(.hm-heads,.hm-entry)>:nth-child(4){display:none}
+ #ms-studio .ms-switch .ms-btn{padding:0 4px;min-width:2.1em}
+}
+@container (max-width:712px){
+ #ms-studio .hm-stage{flex-direction:column;align-items:center;justify-content:flex-start;gap:14px;padding:16px 12px}
+ #ms-studio .hm-next{position:static;transform:none;flex:none}
+ #ms-studio .hm-page{width:min(100%,var(--smallTitleWidth));flex:none}
+}
+@container cover (max-width:385px){
+ #ms-studio .hm-page .hm-manuscript-title{font-size:16px}
+ #ms-studio .hm-page .hm-by{font-size:12px;margin-top:3.1cqw}
+ #ms-studio .hm-page .hm-byline{font-size:14px;margin-top:2.6cqw}
+ #ms-studio .hm-page .hm-imprint{font-size:11.5px;margin-right:8cqw}
+}
+@media (pointer:coarse){
+ #ms-studio .hm-query input{font-size:16px}
+ #ms-studio .hm-header .ms-save span{position:static;clip-path:none;width:auto;height:auto}
+ #ms-studio .hm-library :is(.ms-btn,.ms-choose,.hm-query){min-height:44px;min-width:44px}
+}
+@media (prefers-reduced-motion:reduce){
+ #ms-studio :is(.hm-thumbnail,.hm-next span){transition:none}
+}

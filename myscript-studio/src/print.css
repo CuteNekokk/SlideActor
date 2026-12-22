@@ -1,0 +1,32 @@
+/* Print in document order. Screen pages use absolute positions and can be
+   taller than physical paper. The print layout lets long lines flow across A4. */
+#ms-studio .ms-print{display:none}
+@media print{
+ @page{size:A4;margin:19mm 20mm 19mm 22mm;
+   @bottom-right{content:counter(page);font:10pt "MS Courier",monospace}
+ }
+ html,body{margin:0;padding:0;height:auto;overflow:visible}
+ #ms-studio:not([data-inline]){height:auto;width:auto;container-type:normal;isolation:auto}
+ #ms-studio:not([data-inline])>.ms-shell{display:none!important}
+ #ms-studio .ms-print{
+  display:block;color:#10100f;line-height:1.36;
+  overflow-wrap:anywhere;white-space:pre-wrap;font-variant-ligatures:none;
+  print-color-adjust:exact;-webkit-print-color-adjust:exact
+ }
+ #ms-studio .ms-print h1{
+  font-size:1.17em;text-transform:uppercase;line-height:1.25;
+  margin:0 0 1.4em;padding-bottom:.45em;border-bottom:.6pt solid #aaa;break-after:avoid
+ }
+ #ms-studio .ms-print p{margin:.85em 12% 0;min-height:1.36em;orphans:2;widows:2;text-wrap:pretty}
+ #ms-studio .ms-print p:is([data-kind=slide],[data-kind=action]){margin-inline:0}
+ #ms-studio .ms-print p:is([data-kind=slide],[data-kind=speaker]){
+  text-transform:uppercase;font-weight:700;break-after:avoid;break-inside:avoid
+ }
+ #ms-studio .ms-print p[data-kind=slide]{margin-top:1.45em}
+ #ms-studio .ms-print p[data-kind=speaker]{text-align:center}
+ #ms-studio .ms-print p:is([data-kind=cue],.ms-print-turn){margin-inline:18%;break-inside:avoid}
+ #ms-studio .ms-print p[data-kind=cue]{break-after:avoid}
+ #ms-studio .ms-print p[data-kind=continued],
+ #ms-studio .ms-print p:is([data-kind=speaker],[data-kind=cue])+p{margin-top:0}
+ #ms-studio .ms-print p.ms-print-turn{margin-top:.24em;break-before:avoid}
+}

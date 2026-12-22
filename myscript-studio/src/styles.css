@@ -1,0 +1,363 @@
+@font-face{font-family:"MS Courier";font-weight:400;src:url("@fontsource/courier-prime/files/courier-prime-latin-400-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"MS Courier";font-weight:700;src:url("@fontsource/courier-prime/files/courier-prime-latin-700-normal.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"MS Courier";font-style:italic;src:url("@fontsource/courier-prime/files/courier-prime-latin-400-italic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"MS Courier";font-style:italic;font-weight:700;src:url("@fontsource/courier-prime/files/courier-prime-latin-700-italic.woff2") format("woff2");font-display:swap}
+@font-face{font-family:"MS Inter";font-weight:100 900;src:url("@fontsource-variable/inter/files/inter-latin-wght-normal.woff2") format("woff2");font-display:swap}
+#ms-studio{width:100%;height:100dvh;container-type:inline-size;color-scheme:light;isolation:isolate}
+#ms-studio[data-inline]{height:clamp(635px,78vw,798px)}
+#ms-studio *{box-sizing:border-box}
+#ms-studio .ms-shell{
+ --edge:#dbdbda;--bare:#f9f9f8;--hover:#efefed;--press:#e7e7e6;--soft:#696a6c;
+ --selected:#e7f1fe;--surface:#fff;--desk:#e9e9e8;--text:#151516;
+ --ui:"MS Inter","Segoe UI","Microsoft YaHei",sans-serif;
+ font:450 clamp(14px,1.25cqw,19px)/1.4 var(--ui); text-align:left;letter-spacing:-.013em;
+ background:var(--desk);color:var(--text);width:100%;height:100%;position:relative;
+ display:flex;flex-direction:column;overflow:hidden; -webkit-font-smoothing:antialiased;
+}
+#ms-studio :where(button,input,select){margin:0;min-width:0;border:0;padding:0;border-radius:0;color:inherit;background:none;letter-spacing:inherit;font:inherit;line-height:inherit;box-shadow:none}
+#ms-studio button,#ms-studio select{cursor:pointer}
+#ms-studio :where(button,select):focus-visible{outline:2px solid #5492db;outline-offset:-2px}
+#ms-studio button:disabled{opacity:.34;cursor:default}
+#ms-studio :where(button,select):enabled:active{color:#444}
+#ms-studio :where(h2,h3,p){padding:0;margin:0;letter-spacing:inherit;line-height:inherit;color:inherit;text-wrap:wrap}
+#ms-studio :is(svg){width:1.29em;height:1.29em;flex:none;stroke-width:1.75;display:block}
+#ms-studio .ms-btn,#ms-studio .ms-choose{
+ display:inline-flex;flex:none;align-items:center;justify-content:center;gap:8px;position:relative;
+ border-radius:7px;padding:0 .56em;min-width:2.25em;min-height:2.25em;font-weight:500;white-space:nowrap;transition:background-color .13s
+}
+#ms-studio .ms-choose{justify-content:space-between;line-height:1.2}
+#ms-studio .ms-choose select{opacity:0;position:absolute;inset:0;width:100%;height:100%;font-size:14px;background:white;color:#181818}
+#ms-studio .ms-choose:focus-within{outline:1px solid #88b0de}
+#ms-studio :is(.ms-btn:enabled,.ms-choose):hover{background:var(--hover)}
+#ms-studio .ms-btn[aria-pressed=true]{background:var(--press)}
+#ms-studio .ms-sep{display:block;background:var(--edge);height:1.3em;width:1px;flex:none;margin:0 .42em}
+#ms-studio .ms-top{
+ position:relative;flex:none;z-index:9;background:#fdfdfc;
+ display:flex;align-items:center;justify-content:space-between;gap:12px;
+ padding:0 clamp(10px,1.38cqw,28px);min-height:clamp(52px,4.1cqw,62px);box-shadow:0 1px 0 #0001,0 2px 8px #00000008
+}
+#ms-studio :is(.ms-project,.ms-actions,.ms-switch,.ms-cluster,.ms-heading,.ms-find,.ms-entry){display:flex;align-items:center;min-width:0}
+#ms-studio .ms-project{flex:1;gap:clamp(6px,.8cqw,14px);max-width:39%}
+#ms-studio .ms-brand{padding:0 5px;gap:.53em;letter-spacing:-.035em}
+#ms-studio .ms-brand strong{font-size:1.29em;font-weight:740}
+#ms-studio .ms-brand svg{width:1.58em;height:1.58em;stroke-width:1.65}
+#ms-studio .ms-path{color:#a7a7a7;font-weight:400;font-size:1.23em}
+#ms-studio .ms-title{
+ text-overflow:ellipsis;min-width:0;flex:0 1 auto;padding:6px 5px;
+ color:#2a2a2a;outline:none;border-radius:5px;font-weight:450;font-size:1.04em;letter-spacing:-.017em
+}
+#ms-studio .ms-title:hover{background:#f1f1f0}
+#ms-studio .ms-title:focus{background:#fff;box-shadow:0 0 0 1px #b3bfcc;flex:1 1 auto}
+#ms-studio .ms-actions{gap:.4em;flex:none}
+#ms-studio .ms-switch{gap:4px;position:absolute;left:50%;transform:translateX(-50%)}
+#ms-studio .ms-switch .ms-btn{min-width:2.65em}
+#ms-studio .ms-switch .ms-btn svg{width:1.34em;height:1.34em}
+#ms-studio .ms-locale{gap:5px}
+#ms-studio :is(.ms-choose,.ms-locale) svg{width:1em;height:1em}
+#ms-studio .ms-body{flex:1 1 auto;min-height:0;display:flex;position:relative;overflow:hidden}
+#ms-studio .ms-desk{min-height:0;flex:1;min-width:0;position:relative;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#c2c2c2 transparent;overflow-anchor:none}
+#ms-studio .ms-holder{padding:clamp(22px,2.24cqw,40px) 0 60px;min-width:100%;width:fit-content}
+#ms-studio .ms-hidden{position:absolute;left:-3000px;top:0;visibility:hidden;pointer-events:none;height:0;overflow:hidden;padding:0}
+#ms-studio .ms-write,#ms-studio .ms-reader{
+ margin:auto;position:relative;font:400 var(--type-size)/1.16 var(--typed);letter-spacing:0;
+ color:#10100f;text-rendering:optimizeLegibility; -webkit-text-stroke:.022em currentColor;
+ font-kerning:normal;font-variant-ligatures:none
+}
+#ms-studio .ms-sheet{
+ position:absolute;width:100%;left:0;background:#fff;
+ box-shadow:0 0 0 1px #00000008,0 1px 4px #0001,0 6px 22px #0000000f;
+}
+#ms-studio .ms-running{
+ position:absolute;top:4.7%;z-index:1;left:13.5%;right:6%;display:flex;gap:8%;align-items:center;justify-content:space-between;
+ text-transform:uppercase;font-weight:700;color:#111
+}
+#ms-studio .ms-name{display:block;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-transform:uppercase;font-weight:700}
+#ms-studio button.ms-name:hover{text-decoration:underline;text-decoration-color:#bbb;text-underline-offset:4px}
+#ms-studio .ms-over,#ms-studio .ms-under{position:absolute;font-weight:700}
+#ms-studio .ms-over{top:7.5%;left:13.5%}
+#ms-studio .ms-under{bottom:4.2%;right:9%}
+#ms-studio .ms-manuscript{position:relative;pointer-events:none}
+#ms-studio .ProseMirror{
+ position:relative;display:flex;flex-direction:column;align-items:flex-start;
+ white-space:pre-wrap;white-space:break-spaces;overflow-wrap:anywhere;
+ outline:none;pointer-events:auto;caret-color:black;scroll-margin:60px 0 80px;cursor:text
+}
+#ms-studio :is(.ms-reader,.ProseMirror)>p{
+ display:block;margin:0;padding:0;left:28.5%;width:var(--speech-width,50%);position:relative;
+ min-height:1.16em;font:inherit;line-height:1.16;letter-spacing:0;
+ white-space:pre-wrap;white-space:break-spaces;word-break:normal;overflow-wrap:anywhere;text-align:left
+}
+#ms-studio :is(.ms-reader,.ProseMirror)>p:is([data-kind=slide],[data-kind=action]){left:18.2%;width:75%}
+#ms-studio :is(.ms-reader,.ProseMirror)>p:is([data-kind=slide],[data-kind=speaker]){text-transform:uppercase;font-weight:700}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-kind=speaker]{text-align:center;left:22%;width:59%}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-kind=cue]{left:32.5%;width:42%}
+#ms-studio .ms-slide-turn{position:absolute;left:32.5%;line-height:1.16;white-space:nowrap;pointer-events:none}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-align=left]{text-align:left}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-align=center]{text-align:center}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-align=right]{text-align:right}
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-align=justify]{text-align:justify}
+/* Keep the independent slide number out of the aligned heading text. */
+#ms-studio :is(.ms-reader,.ProseMirror)>p[data-kind=slide][data-align]{width:calc(75% - 3ch)}
+#ms-studio [data-slug]:before{content:attr(data-slug);font-weight:700;color:#101010;cursor:pointer;user-select:none}
+#ms-studio .ProseMirror [data-slug]:hover:before{text-decoration:underline;text-decoration-color:#cacaca;text-underline-offset:4px}
+#ms-studio .ProseMirror>p:after{color:#888987;pointer-events:none;position:absolute;top:0;left:0;right:0;text-align:inherit;white-space:normal;font-weight:400;-webkit-text-stroke:0}
+#ms-studio .ProseMirror p strong{font-weight:700}
+#ms-studio .ProseMirror ::selection{background:#cde5ff}
+#ms-studio .ProseMirror-hideselection *::selection{background:transparent}
+#ms-studio .ms-num{
+ position:absolute;display:flex;align-items:center;justify-content:center;
+ line-height:1.12;min-width:2.2em;height:1.12em;font-weight:700;white-space:nowrap;z-index:1
+}
+#ms-studio .ms-num.left{left:11.8%;transform:translateX(-50%)}
+#ms-studio .ms-num.right{left:93.2%;transform:translateX(-50%)}
+#ms-studio button.ms-num{border-radius:4px;cursor:pointer;transition:background .15s}
+#ms-studio button.ms-num:is(:hover,:focus-visible){background:#e9eff6;box-shadow:0 0 0 4px #e9eff6}
+#ms-studio .ms-num.pinned{text-decoration:underline dotted #8b8c8e;text-underline-offset:.16em}
+#ms-studio .ms-insert{position:absolute;left:-1.85em;transform:translateY(-50%);min-width:1.7em;min-height:1.7em;padding:0;color:#929391;border-radius:6px}
+#ms-studio .ms-insert svg{width:1em;height:1em;stroke-width:1.5}
+#ms-studio .ms-insert.active{color:#70716e}
+#ms-studio .ms-insert:hover{color:#131313;background:#ddd}
+#ms-studio .ms-spreads{position:relative;display:grid;align-content:start;justify-content:center;grid-template-columns:auto auto;align-items:start;gap:var(--gutter);padding:var(--gutter);min-width:100%;width:max-content}
+#ms-studio .ms-reader{position:absolute;transform-origin:top left;user-select:text}
+#ms-studio .ms-scale{position:relative}
+#ms-studio .ms-reader>p[data-kind]{position:absolute}
+#ms-studio .ms-reader [data-slug]:before{cursor:text}
+
+#ms-studio .ms-pop{position:absolute;z-index:15;background:#fff;color:#191919;box-shadow:0 1px 4px #1515150c,0 8px 30px #15151518,0 0 0 1px #00000012;border-radius:10px;padding:6px;font:470 14px/1.35 var(--ui)}
+#ms-studio .ms-float{position:absolute;left:0;top:9px;display:flex;justify-content:center;z-index:6;pointer-events:none;container:writing-area / inline-size}
+#ms-studio .ms-format{display:flex;position:relative;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 18px);padding:6px 7px;pointer-events:auto}
+#ms-studio .ms-format .ms-choose{font-size:13px;gap:5px}
+#ms-studio .ms-format .ms-size{min-width:50px}
+#ms-studio .ms-format .ms-paragraph{width:116px;min-height:32px}
+#ms-studio .ms-cn .ms-format .ms-paragraph{width:100px}
+#ms-studio .ms-presets{position:relative;flex:none}
+#ms-studio .ms-paragraph[aria-expanded=true]{background:var(--hover)}
+#ms-studio .ms-preset-list{top:calc(100% + 9px);left:0;width:max-content;max-width:min(366px,calc(100cqw - 26px));padding:5px}
+#ms-studio .ms-preset-option{
+ display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;border-radius:6px;
+ padding:9px 10px;min-height:37px;font:500 14px/1.4 var(--ui);text-align:left
+}
+#ms-studio .ms-preset-option .ms-effect{font-size:13px;font-weight:420;color:#606367;margin-left:.36em}
+#ms-studio .ms-cn .ms-effect{margin-left:0}
+#ms-studio .ms-preset-option[aria-checked=true]{background:#f2f2f0}
+#ms-studio .ms-preset-option:enabled:is(:hover,:focus-visible){background:var(--selected)}
+#ms-studio .ms-preset-list svg{width:16px;height:16px;stroke-width:2}
+#ms-studio .ms-alignment .ms-btn{min-width:32px;min-height:32px}
+#ms-studio .ms-alignment .ms-btn[aria-pressed=true]{background:var(--press);color:#111}
+#ms-studio .ms-format .ms-font{min-width:115px}
+#ms-studio .ms-cluster{gap:1px}
+#ms-studio .ms-paint{position:relative}
+#ms-studio .ms-swatches{top:calc(100% + 10px);right:-26px;padding:10px}
+#ms-studio .ms-swatches>div:first-child{font-size:12px;color:var(--soft);padding:2px 5px 8px}
+#ms-studio .ms-swatches span{display:block;width:20px;height:20px;border-radius:50%;border:1px solid #0001}
+#ms-studio .ms-swatches .ms-btn{padding:3px}
+#ms-studio .ms-list{right:12px;top:calc(100% + 5px);max-height:min(440px,65vh);max-width:calc(100% - 20px);overflow:auto;min-width:154px}
+#ms-studio .ms-list.ms-lang{right:53px}
+#ms-studio .ms-top>:is(.files,.more){display:contents}
+#ms-studio .ms-files{width:284px;font-size:min(1em,15px)}
+#ms-studio .ms-drafts{max-height:148px;overflow:auto}
+#ms-studio .ms-save{flex:none;color:#666866;display:inline-flex;align-items:center;gap:4px;font-size:clamp(12px,.79em,14px);white-space:nowrap;min-width:8.5em}
+#ms-studio .ms-cn .ms-save{min-width:5.6em}
+#ms-studio .ms-save svg{width:1.1em;height:1.1em;stroke-width:2}
+#ms-studio .ms-save i{width:1.1em;text-align:center}
+#ms-studio .ms-save i:before{content:"";display:inline-block;width:.44em;height:.44em;border-radius:50%;background:currentColor;vertical-align:middle}
+#ms-studio .ms-save:not([data-status=saved],[data-status=saving]){color:#953a13}
+#ms-studio .ms-banner{display:flex;align-items:center;flex-wrap:wrap;flex:none;gap:6px;padding:5px 16px;background:#f7f7f4;color:#343534;font-size:14px;border-bottom:1px solid var(--edge)}
+#ms-studio .ms-banner span{flex:1;min-width:14em}
+#ms-studio .ms-banner .ms-btn{font-weight:600;font-size:13px;min-height:30px}
+#ms-studio .ms-warning{color:#843c13;background:#fff6e3}
+#ms-studio .ms-warning .ms-btn{border:1px solid #e5c7a7}
+#ms-studio .ms-library-files{border-top:1px solid var(--edge);padding:10px 0;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;color:#555;font-size:12px}
+#ms-studio .ms-library-files .ms-btn{gap:5px;padding:0 4px}
+@container (max-width:980px){
+ #ms-studio .ms-top .ms-save{min-width:0}
+ #ms-studio .ms-save span{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+}
+#ms-studio .files .ms-files{left:10px;right:auto}
+#ms-studio .ms-list .ms-btn{width:100%;justify-content:flex-start;font-weight:450;min-height:37px;padding-inline:10px;gap:11px}
+#ms-studio .ms-list .ms-btn svg.lucide-check{margin-left:auto}
+#ms-studio .ms-list .ms-btn span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#ms-studio .ms-rule{height:1px;margin:5px 3px;background:var(--edge)}
+#ms-studio .ms-guide{width:min(310px,96%);right:8px;top:calc(100% + 6px);padding:14px}
+#ms-studio .ms-guide p{color:var(--soft);margin:12px 0 0;font-size:13px}
+#ms-studio .ms-writing{width:min(348px,calc(100% - 20px));right:10px;top:calc(100% + 6px);padding:12px 17px 16px;max-height:calc(100dvh - 100% - 16px);overflow:auto}
+#ms-studio .ms-writing .ms-heading{font-size:16px;margin-bottom:5px}
+#ms-studio .ms-writing-option{display:flex;align-items:center;gap:10px;cursor:pointer;min-height:33px}
+#ms-studio .ms-writing-option input{width:16px;height:16px;accent-color:#202021;cursor:pointer;flex:none}
+#ms-studio .ms-writing-option input:disabled~*{opacity:.48}
+#ms-studio .ms-writing-option small{margin-left:auto;color:var(--soft);font-size:13px}
+#ms-studio .ms-writing p{font-size:12.5px;line-height:1.45;color:var(--soft);margin:1px 0 8px}
+#ms-studio .ms-writing label+p{padding-left:26px}
+#ms-studio .ms-writing .ms-rule{margin:11px 0}
+#ms-studio .ms-writing strong{font-weight:600;display:block;margin:14px 0 5px}
+#ms-studio .ms-writing form,#ms-studio .ms-personal-rule{display:grid;align-items:center;grid-template-columns:minmax(0,2fr) 16px minmax(0,3fr) 34px;gap:7px;margin-top:6px;overflow-wrap:anywhere}
+#ms-studio .ms-writing form input{height:34px;border:1px solid var(--edge);padding:0 8px;border-radius:6px;font-size:13px}
+#ms-studio .ms-writing :is(form,.ms-personal-rule) svg{width:16px;height:16px}
+#ms-studio .ms-writing .ms-btn{min-width:0;padding:0}
+#ms-studio .ms-writing .ms-heading .ms-btn{width:34px}
+#ms-studio .ms-writing [role=alert]{color:#a43931;margin-top:6px}
+#ms-studio .ms-offer{min-width:112px;height:34px;padding:0 12px;font-size:14px;white-space:nowrap}
+#ms-studio .ms-offer span{color:var(--soft)}
+#ms-studio .ms-offer:hover{background:var(--selected)}
+#ms-studio .ms-k{display:flex;justify-content:space-between;align-items:center;gap:9px;padding:6px 0}
+#ms-studio .ms-k kbd{padding:2px 6px;background:#f3f3f2;border:1px solid #e0e0de;border-radius:5px;font:13px monospace}
+#ms-studio .ms-library{
+ position:relative;z-index:3;flex:none;width:var(--drawer);max-width:100%;min-height:0;display:flex;flex-direction:column;
+ background:#fff;border-left:1px solid var(--edge);padding:1.41em 1.2em 0;
+ font-size:clamp(15px,1.29cqw,20px);font-weight:450
+}
+#ms-studio .ms-heading{justify-content:space-between;gap:6px}
+#ms-studio .ms-heading .ms-btn{margin-right:-.5em}
+#ms-studio .ms-library h2{font:680 1.48em/1.3 var(--ui);letter-spacing:-.035em}
+#ms-studio .ms-library h3{font:500 .9em/1.3 var(--ui);letter-spacing:-.012em;color:var(--soft);margin:1.72em 0 .48em}
+#ms-studio .ms-find{border:1px solid #d4d4d3;border-radius:7px;min-height:2.52em;padding:0 .7em;gap:10px;margin-top:1.45em;box-shadow:0 1px 3px #00000005}
+#ms-studio .ms-find:focus-within{border-color:#939eae;box-shadow:0 0 0 2px #6199e314}
+#ms-studio .ms-find svg{width:1.2em;height:1.2em}
+#ms-studio .ms-find input{display:block;min-width:0;flex:1;outline:0;height:2.45em}
+#ms-studio .ms-find input::placeholder{color:#848485}
+#ms-studio .ms-find .ms-btn{margin-right:-.6em}
+#ms-studio .ms-rows{overflow:auto;flex:0 1 auto;margin:0 -8px;padding:0 8px 15px;overscroll-behavior:contain;scrollbar-width:thin}
+#ms-studio .ms-entry{border-radius:7px;position:relative;margin:0 -5px}
+#ms-studio .ms-entry-btn,#ms-studio .ms-suggest{flex:1;display:flex;text-align:left;align-items:center;justify-content:flex-start;gap:.87em;min-height:2.8em;padding:.52em .6em;width:100%;font-weight:450}
+#ms-studio .ms-entry-btn>span,#ms-studio .ms-suggest>span{min-width:0;flex:1;overflow-wrap:anywhere}
+#ms-studio .ms-entry-btn small,#ms-studio .ms-suggest small{display:block;font-size:.8em;color:var(--soft);margin-top:2px}
+#ms-studio .ms-enter{visibility:hidden}
+#ms-studio .ms-active .ms-enter{visibility:visible}
+#ms-studio .ms-entry .ms-remove{position:absolute;right:.3em;opacity:0;min-width:1.9em;padding:0;font-size:.78em;color:var(--soft)}
+#ms-studio .ms-entry:hover .ms-enter,#ms-studio .ms-entry:focus-within .ms-enter{visibility:hidden}
+#ms-studio .ms-entry:is(:hover,:focus-within) .ms-remove{opacity:1}
+#ms-studio .ms-entry .ms-remove:hover{color:#a43931;background:#ffeded}
+#ms-studio .ms-entry:hover,#ms-studio .ms-entry.ms-active,#ms-studio .ms-suggest[aria-selected=true]{background:var(--selected)}
+#ms-studio .ms-add{margin:1.45em 0 0 -.25em;gap:.8em;font-weight:500}
+#ms-studio .ms-addform{padding:12px 0 24px;border-top:1px solid var(--edge);display:flex;flex-direction:column;align-items:stretch;gap:10px;font-size:14px}
+#ms-studio :is(.ms-addform,.ms-numpad) input,#ms-studio .ms-addform .ms-choose{border:1px solid #cecfcb;border-radius:6px;padding:8px 10px}
+#ms-studio .ms-btn.ms-primary{color:#fff;background:#1c1c1b;padding:0 15px}
+#ms-studio .ms-btn.ms-primary:hover{color:#fff;background:#3c3c3b}
+#ms-studio .ms-nothing{font-size:14px;color:#727372;text-align:center;padding:10px 6px}
+#ms-studio .ms-numpad{width:231px;padding:11px 14px}
+#ms-studio .ms-numpad input{width:72px;margin-right:6px}
+#ms-studio .ms-numpad .ms-cluster{margin-top:5px;justify-content:space-between}
+#ms-studio small[role=alert]{color:#a12d21;font-size:12px;display:block;margin-top:5px}
+#ms-studio .ms-slash{width:min(306px,calc(100% - 12px));max-height:266px;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin}
+#ms-studio .ms-suggest{border-radius:6px;min-height:42px;font-size:14px}
+#ms-studio .ms-suggest svg:last-child{margin-left:auto;color:#6e7984}
+#ms-studio .ms-scrim{position:absolute;inset:0;width:100%;height:100%;background:#00000014;z-index:2}
+@container (max-width:1140px){
+ #ms-studio .ms-tools span{display:none}
+ #ms-studio .ms-actions{gap:.16em}
+ #ms-studio .ms-project{max-width:40%}
+ #ms-studio .ms-insert{left:-1.42em}
+ #ms-studio .ms-reading .ms-project{max-width:37%}
+ #ms-studio .ms-top .ms-tools span{display:none}
+}
+@container (max-width:970px){
+ #ms-studio .ms-insert{min-width:1.4em;padding:0;left:-1.36em}
+ #ms-studio .ms-format .ms-sep{margin-inline:3px}
+}
+@container (max-width:894px){
+ #ms-studio .ms-library{position:absolute;right:0;bottom:0;top:0;box-shadow:-7px 0 30px #0001;width:min(320px,89cqw)}
+ #ms-studio .ms-actions .ms-sep{margin:0 2px}
+ #ms-studio .ms-reading .ms-book span{display:none}
+ #ms-studio .ms-switch{position:static;transform:none}
+ #ms-studio .ms-project{max-width:none}
+ #ms-studio .ms-reading .ms-project{max-width:none}
+ #ms-studio .ms-format .ms-btn{padding:0 5px;min-width:30px}
+}
+@container (max-width:740px){
+ #ms-studio .ms-book span{display:none}
+ #ms-studio .ms-brand strong{font-size:1.15em}
+ #ms-studio .ms-project{gap:4px}
+ #ms-studio .ms-top{gap:6px}
+}
+/* Fit the toolbar to the paper area left over after opening Phrasebook. */
+@container writing-area (max-width:764px){
+ #ms-studio .ms-format{row-gap:5px;max-width:min(418px,calc(100% - 18px))}
+ #ms-studio .ms-format .ms-sep{display:none}
+ #ms-studio .ms-format .ms-font{min-width:99px}
+ #ms-studio .ms-presets,#ms-studio .ms-format .ms-paint{position:static}
+ #ms-studio .ms-preset-list{top:calc(100% + 5px);left:50%;transform:translateX(-50%)}
+ #ms-studio .ms-swatches{right:6px}
+}
+@container (max-width:679px){
+ #ms-studio .ms-spreads{grid-template-columns:auto}
+ #ms-studio .ms-holder{padding:12px 0 25px}
+}
+#ms-studio .ms-small .ms-running{top:27px;left:9%;right:7%;font-size:.84em}
+#ms-studio .ms-small .ms-over{top:48px;left:9%;font-size:.8em}
+#ms-studio .ms-small p:is([data-kind=slide],[data-kind=action]){left:12%;width:79%}
+#ms-studio .ms-small .ProseMirror>p[data-kind=slide][data-align]{width:calc(79% - 2ch)}
+#ms-studio .ms-small .ProseMirror p:is([data-kind=dialogue],[data-kind=continued]){left:16%;width:76%}
+#ms-studio .ms-small .ProseMirror p[data-kind=cue]{left:22%;width:69%}
+#ms-studio .ms-small .ms-slide-turn{left:22%}
+#ms-studio .ms-small .ms-num{min-width:1.7em;font-size:.85em;line-height:1.29;height:1.29em}
+#ms-studio .ms-small .ms-num.left{left:6%}
+#ms-studio .ms-small .ms-num.right{left:95.5%}
+#ms-studio .ms-small .ms-insert{left:0;font-size:1em;min-width:2em}
+#ms-studio .ms-small .ms-insert svg{width:1.15em;height:1.15em}
+@container (max-width:580px){
+ #ms-studio .ms-preset-option{padding:9px 8px;gap:5px}
+ #ms-studio .ms-brand strong,#ms-studio .ms-path,#ms-studio .ms-actions>.ms-sep{display:none}
+ #ms-studio .ms-top{padding:0 6px;gap:1px;flex-wrap:wrap;min-height:54px}
+ #ms-studio .ms-actions{gap:0}
+ #ms-studio .ms-top .ms-btn{padding:0 5px;min-width:2.36em;min-height:36px}
+ #ms-studio .ms-switch{gap:1px}
+ #ms-studio .ms-title{min-width:0;max-width:100%;width:auto}
+}
+@container (max-width:465px){
+ #ms-studio .ms-top{padding:3px 7px 6px;display:grid;grid-template-columns:auto 1fr;row-gap:2px;column-gap:0}
+ #ms-studio .ms-project{grid-column:1/-1;width:100%;display:flex}
+ #ms-studio .ms-brand strong,#ms-studio .ms-path{display:initial}
+ #ms-studio .ms-actions{justify-content:flex-end;gap:4px}
+ #ms-studio .ms-switch .ms-sep{display:none}
+ #ms-studio .ms-zoom{font-size:12px;padding:0 2px;gap:1px}
+ #ms-studio .ms-zoom svg{display:none}
+ #ms-studio .ms-top .ms-title{flex:1}
+ #ms-studio .ms-format{padding:4px}
+ #ms-studio .ms-format .ms-btn{min-height:34px}
+}
+@media (pointer:coarse){
+ @container writing-area (min-width:765px) and (max-width:940px){
+  #ms-studio .ms-format{row-gap:5px;max-width:478px}
+  #ms-studio .ms-format .ms-sep{display:none}
+  #ms-studio .ms-presets{position:static}
+  #ms-studio .ms-preset-list{top:calc(100% + 5px);left:50%;transform:translateX(-50%)}
+ }
+ @container writing-area (max-width:764px){
+  #ms-studio .ms-format{max-width:min(478px,calc(100% - 18px))}
+ }
+ #ms-studio .ms-preset-option,#ms-studio .ms-format .ms-paragraph{min-height:44px}
+ #ms-studio .ms-entry .ms-remove{opacity:1}
+ #ms-studio .ms-entry .ms-enter{visibility:hidden}
+ #ms-studio .ms-top .ms-btn,#ms-studio .ms-format .ms-btn{min-height:42px;min-width:38px}
+ #ms-studio .ms-title,#ms-studio input,#ms-studio select{font-size:16px}
+}
+@media (prefers-reduced-motion:reduce){#ms-studio *{transition:none!important}}
+
+#ms-studio .ms-reader .ms-running{z-index:auto}
+#ms-studio .ms-reading .ms-scale:only-child{grid-column:1 / -1}
+#ms-studio .ms-reading .ms-scale:only-child{margin:auto}
+#ms-studio .ms-write .ms-running{pointer-events:none}
+#ms-studio .ms-write .ms-running button{pointer-events:auto}
+#ms-studio .ms-cn .ms-choose.ms-font{min-width:108px}
+#ms-studio .ms-small .ms-running{top:24px}
+#ms-studio .ms-small .ms-insert{transform:translate(-30%,-50%)}
+#ms-studio .ms-library .ms-entry-btn{min-height:2.65em}
+@container (min-width:1150px){
+ #ms-studio .ms-top .ms-btn{min-height:2em}
+ #ms-studio .ms-top .ms-tools span{font-size:.94em}
+ #ms-studio .ms-top .ms-btn.ms-brand{gap:.46em}
+}
+
+#ms-studio .ms-zoomed .ms-running{top:5.4%}
+#ms-studio .ms-zoomed .ms-over{top:8%}
+#ms-studio .ms-reader .ms-running{left:12.8%;top:4.9%}
+#ms-studio .ms-reader .ms-over{left:12.8%;top:9.3%}
+#ms-studio .ms-reader .ms-under{bottom:4.4%}
+#ms-studio .ms-zoomed .ms-name,#ms-studio .ms-reader .ms-name{max-width:92%}
+#ms-studio .ms-zoomed:not(.ms-hidden){padding-top:clamp(22px,2.55cqw,40px)}
+#ms-studio .ms-zoomed .ms-write .ms-num.right{left:93.6%}
+@container(max-width:465px){
+ #ms-studio .ms-small .ms-guide{max-height:480px;overflow:auto}
+ #ms-studio .ms-addform{padding-bottom:10px}
+}
+
