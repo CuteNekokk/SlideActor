@@ -1,11 +1,21 @@
 name: Build SlideActor preview
 on:
   workflow_dispatch:
+    inputs:
+      platform:
+        description: Build both desktop apps or just one platform
+        required: true
+        type: choice
+        default: all
+        options:
+          - all
+          - macos
+          - windows
 
 permissions:
   contents: read
 concurrency:
-  group: slideactor-preview
+  group: slideactor-preview-${{ inputs.platform }}
   cancel-in-progress: false
 
 defaults:
@@ -15,19 +25,13 @@ defaults:
 jobs:
   preview:
     if: github.event.repository.private == true
-    name: ${{ matrix.name }}
+    name: ${{ matrix.target == 'macos' && 'Mac universal' || 'Windows x64 and offline HTML' }}
     timeout-minutes: 45
-    runs-on: ${{ matrix.os }}
+    runs-on: ${{ matrix.target == 'macos' && 'macos-latest' || 'windows-2025' }}
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - os: windows-2025
-            name: Windows x64 and offline HTML
-            target: windows
-          - os: macos-15
-            name: Mac universal
-            target: macos
+        target: ${{ fromJSON(inputs.platform == 'macos' && '["macos"]' || inputs.platform == 'windows' && '["windows"]' || '["windows","macos"]') }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:

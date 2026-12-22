@@ -4,7 +4,7 @@
 
 ## 手动构建
 
-1. 进入 **Actions → Build SlideActor preview → Run workflow**，选择 `main`。
+1. 进入 **Actions → Build SlideActor preview → Run workflow**，选择 `main`。默认 `all` 构建全部版本。只需复测一边时选 `macos` 或 `windows`，后者同时生成 HTML。
 2. 等待 Windows 和 Mac 两项检查完成。构建只在私有仓库内手动运行。
 3. 在本次运行的 **Artifacts** 区域下载试用文件。文件保留 7 天。运行流程不会创建 Release 或公开下载链接。
 
