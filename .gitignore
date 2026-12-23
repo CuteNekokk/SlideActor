@@ -1,7 +1,19 @@
-# Only internal build inputs belong in this repository.
+# Track build inputs, documentation and approved demo artwork.
 /*
 !/.gitignore
 !/README.md
+!/README.zh-CN.md
+!/LICENSE
+!/LICENSE.zh-CN.md
+!/THIRD_PARTY_NOTICES.md
+!/docs/
+/docs/*
+!/docs/BUILDING.md
+!/docs/RELEASE-v0.1.0.md
+!/docs/readme/
+/docs/readme/*
+!/docs/readme/*.gif
+!/docs/readme/*.png
 !/.github/
 !/.github/workflows/
 !/myscript-studio/
