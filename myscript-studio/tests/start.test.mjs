@@ -2,9 +2,57 @@ import {test} from 'node:test'
 import assert from 'node:assert/strict'
 import {fresh,createDraft,scriptRows,resumeLabel} from '../src/start.js'
 import {snapshot,validateWorkspace,exportScript,importScript,openDesktop,localKey} from '../src/desktop.js'
-import {defaults} from '../src/manuscript.js'
+import {defaults,newState} from '../src/manuscript.js'
+import {packLibrary,readLibrary} from '../src/library.js'
+import {writingSettings} from '../src/assistance.js'
 
 const labels={untitled:'Untitled',coverPage:'Cover',bodyPage:'Body'}
+const demo=()=>({...fresh({title:'The Time We Lose',cover:{author:'Alex',occasion:'Public Speaking'}}),state:newState(false)})
+const workspace=(slots,slot=0)=>snapshot(slots,slot,slots[slot]?.state,defaults,'zh','list')
+
+test('An empty shelf stores preferences, accepts a backup and has no placeholder manuscript',()=>{
+  const empty=workspace([])
+  assert.deepEqual(validateWorkspace(empty),empty)
+  assert.deepEqual(readLibrary(packLibrary(empty,writingSettings(null))).workspace,empty)
+  assert.throws(()=>validateWorkspace({...empty,slot:1}))
+  assert.throws(()=>validateWorkspace({...empty,slot:-1}))
+  assert.throws(()=>validateWorkspace({...empty,shelf:workspace([demo()]).shelf}))
+  const original=workspace([demo()])
+  const backup=readLibrary(packLibrary(original,writingSettings(null)))
+  assert.deepEqual(backup.workspace,empty)
+  assert.equal(original.scripts.length,1)
+})
+test('Remove the untouched demo on load, preserving slot, covers, cursor, rules and raw storage',()=>{
+  const first=createDraft({title:'First'},1),last=createDraft({title:'Last'},2)
+  last.state=last.state.apply(last.state.tr.insertText('My closing line.'))
+  const data=workspace([first,demo(),last],2)
+  const raw=JSON.stringify(data)
+  const desk=openDesktop({localStorage:{getItem:()=>raw,setItem:()=>assert.fail('rewrote the shelf')}})
+  assert.deepEqual(desk.initial,JSON.parse(JSON.stringify(workspace([first,last],1))))
+  assert.deepEqual(validateWorkspace({...data,slot:1}),workspace([first,last],0))
+  const legacy=snapshot([demo(),last],1,last.state,defaults,'en')
+  assert.deepEqual(validateWorkspace(legacy),snapshot([last],0,last.state,defaults,'en'))
+  const oldCover=demo()
+  oldCover.cover=fresh().cover
+  assert.deepEqual(validateWorkspace(workspace([oldCover])),workspace([]))
+})
+test('Keep any same-title user manuscript and any changed or explicitly imported sample',()=>{
+  const sameTitle=fresh({title:'The Time We Lose'})
+  const changed=demo()
+  changed.state=changed.state.apply(changed.state.tr.insertText('Edited!'))
+  const renamed=demo(),styled=demo(),credited=demo(),edited=demo()
+  renamed.title='The Time We Lost'
+  styled.style.size=22
+  credited.cover.author='My name'
+  edited.modified=100
+  const imported=createDraft(importScript(exportScript(demo(),demo().state)),123)
+  const personal=[sameTitle,changed,renamed,styled,credited,edited,imported]
+  const data=workspace([demo(),...personal],3)
+  assert.deepEqual(validateWorkspace(data),workspace(personal,2))
+  const old=data.scripts[0]
+  assert.throws(()=>validateWorkspace({...data,scripts:[{...old,doc:null}],shelf:undefined,slot:0}))
+})
+
 test('An original v1 workspace needs no import, invented dates, or copies of sample scripts',()=>{
   const slots=['A','B','C'].map(title=>fresh({title}))
   const old=snapshot(slots,1,slots[1].state,defaults,'zh')

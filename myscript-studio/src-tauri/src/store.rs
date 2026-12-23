@@ -142,8 +142,12 @@ impl Store {
     // Full document/schema checks run in the shared editor before opening and saving.
     pub fn save(&self, raw: &str, expected: Option<&str>, recovery: bool) -> Result<String,&'static str> {
         let data:serde_json::Value = serde_json::from_str(raw).map_err(|_|"failed")?;
+        let workspace=&data["workspace"];
+        let scripts=workspace["scripts"].as_array().ok_or("failed")?;
         if data["format"]!="SlideActor Library" || data["version"]!=1 ||
-            data["workspace"]["scripts"].as_array().is_none_or(|s|s.is_empty()) {
+            (scripts.is_empty() && (workspace["slot"]!=0 ||
+                workspace["shelf"]["entries"].as_array().is_none_or(|entries| !entries.is_empty()) ||
+                !workspace["library"].is_array())) {
             return Err("failed")
         }
         let _guard = self.lock().map_err(io_failed)?;
@@ -179,6 +183,21 @@ mod tests {
     }
     fn sample(value:u8)->String{
         serde_json::json!({"format":"SlideActor Library","version":1,"workspace":{"scripts":[{"title":"中英","v":value}]}}).to_string()
+    }
+    #[test]
+    fn accepts_an_empty_shelf_but_not_a_missing_or_inconsistent_library(){
+        let dir=tempdir().unwrap();
+        let store=Store(dir.path().to_path_buf());
+        let mut data=serde_json::json!({"format":"SlideActor Library","version":1,
+            "workspace":{"scripts":[],"slot":0,"library":[],"shelf":{"layout":"covers","entries":[]}}});
+        let saved=data.to_string();
+        let rev=store.save(&saved,None,false).unwrap();
+        data["workspace"]["slot"]=1.into();
+        assert_eq!(store.save(&data.to_string(),Some(&rev),false),Err("failed"));
+        data["workspace"]["slot"]=0.into();
+        data["workspace"]["shelf"]=serde_json::Value::Null;
+        assert_eq!(store.save(&data.to_string(),Some(&rev),false),Err("failed"));
+        assert_eq!(store.load().unwrap().raw.unwrap(),saved);
     }
     #[test]
     fn previous_is_preserved_and_a_stale_window_cannot_overwrite(){

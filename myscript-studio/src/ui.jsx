@@ -10,6 +10,7 @@ export const copy={
   coverPage:'Cover',bodyPage:'Script',editCover:'Edit cover',done:'Done',
   credit:'Credit',byline:'Author',occasion:'Course or event',edition:'Draft',date:'Date',
   findScript:'Search scripts',noneFound:'No matching scripts',sort:'Sort scripts',recent:'Last edited',
+  emptyShelf:'No scripts yet',firstScript:'Create a new script or open a .slideactor file.',
   byName:'Title',openLocal:'Open',resumeAt:'Resume',today:'Today',yesterday:'Yesterday',clearSearch:'Clear search',
   earlier:'Earlier',lastOpen:'Last opened',shelfHint:'Drafts stay in this browser on this device. To take a copy elsewhere, open a script and choose More → Download .slideactor.',
   local:'Saved locally',saving:'Saving…',unsaved:'Not saved',retry:'Retry',
@@ -32,7 +33,7 @@ export const copy={
   mixed:'Mixed',reapply:'Select the current style again to restore its default alignment.',
   write:'Write',read:'Two-page view',tools:'Toolbar',phrases:'Phrasebook',more:'More',title:'Script title',untitled:'Untitled script',draft:'First draft',
   insert:'Insert',add:'Add phrase',speech:'Spoken phrases',cues:'Stage cues',cue:'Stage cue',dialogue:'Dialogue',speaker:'Speaker',action:'Action',slide:'Slide heading',entry:'Phrase',find:'Find a phrase',word:'New phrase',close:'Close',remove:'Remove',no:'No matches',searchHint:'Search in English or Chinese',results:'Matches',
-  number:'Slide number',set:'Set',auto:'Auto',fixed:'Manually numbered',reset:'Automatic numbering',invalid:'Choose a number from 1 to 9999.',lang:'Interface language',file:'Scripts',blank:'New script',sample:'Example script',mine:'My draft',export:'Download text',undo:'Undo',redo:'Redo',bold:'Bold',italic:'Italic',underline:'Underline',clear:'Clear formatting',ink:'Text color',fill:'Highlight',font:'Script font',size:'Script size',style:'Paragraph style',normal:'Default',fit:'Fit',zoom:'Page zoom',help:'Writing shortcuts',open:'Open toolbar',hint:'Start writing, or type / to insert',heading:'Slide title',author:'Speaker name',speak:'Spoken phrase',dup:'That phrase is already in your list.',bad:'Enter a phrase first.',intro:'Start writing',pin:'Edit slide number',scroll:'Double-click a paragraph to edit',saved:'Text downloaded',mode:'Page view',back:'Back to writing',newcue:'Stage direction',doc:'Script',moreTips:'Use the arrow keys and Enter to insert.',examples:'More phrases',return:'New paragraph',force:'Line break',exit:'Exit reading or close menus',addline:'Write here',defaults:'Reset',show:'Browse all phrases',less:'Show favorites',manual:'Manual',typing:'The toolbar hides as you type.'
+  number:'Slide number',set:'Set',auto:'Auto',fixed:'Manually numbered',reset:'Automatic numbering',invalid:'Choose a number from 1 to 9999.',lang:'Interface language',file:'Scripts',blank:'New script',mine:'My draft',export:'Download text',undo:'Undo',redo:'Redo',bold:'Bold',italic:'Italic',underline:'Underline',clear:'Clear formatting',ink:'Text color',fill:'Highlight',font:'Script font',size:'Script size',style:'Paragraph style',normal:'Default',fit:'Fit',zoom:'Page zoom',help:'Writing shortcuts',open:'Open toolbar',hint:'Start writing, or type / to insert',heading:'Slide title',author:'Speaker name',speak:'Spoken phrase',dup:'That phrase is already in your list.',bad:'Enter a phrase first.',intro:'Start writing',pin:'Edit slide number',scroll:'Double-click a paragraph to edit',saved:'Text downloaded',mode:'Page view',back:'Back to writing',newcue:'Stage direction',doc:'Script',moreTips:'Use the arrow keys and Enter to insert.',examples:'More phrases',return:'New paragraph',force:'Line break',exit:'Exit reading or close menus',addline:'Write here',defaults:'Reset',show:'Browse all phrases',less:'Show favorites',manual:'Manual',typing:'The toolbar hides as you type.'
  },
  zh:{
   writing:'写作辅助',
@@ -40,6 +41,7 @@ export const copy={
   coverPage:'封面',bodyPage:'正文',editCover:'编辑封面',done:'完成',
   credit:'署名用语',byline:'作者',occasion:'课程或场合',edition:'稿次',date:'日期',
   findScript:'搜索稿件',noneFound:'没有匹配的稿件',sort:'稿件排序',recent:'最近编辑',
+  emptyShelf:'还没有稿件',firstScript:'新建一篇讲稿，或打开已有的 .slideactor 文件。',
   byName:'标题',openLocal:'打开',resumeAt:'上次位置',today:'今天',yesterday:'昨天',clearSearch:'清空搜索',
   earlier:'较早',lastOpen:'上次打开',shelfHint:'稿件保存在本机的当前浏览器。换设备或移动编辑器前，请打开稿件，选择「更多 → 下载可编辑稿件」。',
   local:'已存本地',saving:'保存中…',unsaved:'未保存',retry:'重试',
@@ -62,7 +64,7 @@ export const copy={
   mixed:'多种样式',reapply:'重新选择当前样式可恢复默认对齐方式。',
   write:'写稿',read:'双页通读',tools:'工具栏',phrases:'词库',more:'更多',title:'讲稿标题',untitled:'未命名讲稿',draft:'初稿',
   insert:'插入',add:'添加词条',speech:'口语表达',cues:'动作提示',cue:'动作提示',dialogue:'台词',speaker:'讲者',action:'动作说明',slide:'幻灯片标题',entry:'词条',find:'搜索中文或英文',word:'新词条',close:'关闭',remove:'移除',no:'没有匹配项',searchHint:'可用中英文检索',results:'搜索结果',
-  number:'幻灯片编号',set:'确定',auto:'自动',fixed:'手动编号',reset:'恢复自动编号',invalid:'请输入 1 到 9999 之间的数字。',lang:'界面语言',file:'讲稿',blank:'新建讲稿',sample:'示例稿',mine:'我的讲稿',export:'下载纯文本',undo:'撤销',redo:'重做',bold:'加粗',italic:'斜体',underline:'下划线',clear:'清除格式',ink:'文字颜色',fill:'高亮颜色',font:'讲稿字体',size:'讲稿字号',style:'段落样式',normal:'默认',fit:'适应窗口',zoom:'页面缩放',help:'写稿快捷键',open:'展开工具栏',hint:'直接写稿，或输入 / 插入内容',heading:'幻灯片标题',author:'讲者姓名',speak:'口语表达',dup:'词库中已有该词条。',bad:'请先填写词条。',intro:'开始写稿',pin:'修改幻灯片编号',scroll:'双击段落返回编辑',saved:'已下载纯文本',mode:'页面视图',back:'返回写稿',newcue:'动作说明',doc:'讲稿',moreTips:'用方向键选择，回车插入。',examples:'更多表达',return:'另起一段',force:'换行',exit:'退出通读或关闭菜单',addline:'在这里写稿',defaults:'重置',show:'浏览全部表达',less:'只看常用',manual:'手动',typing:'输入文字时会自动收起工具栏。'
+  number:'幻灯片编号',set:'确定',auto:'自动',fixed:'手动编号',reset:'恢复自动编号',invalid:'请输入 1 到 9999 之间的数字。',lang:'界面语言',file:'讲稿',blank:'新建讲稿',mine:'我的讲稿',export:'下载纯文本',undo:'撤销',redo:'重做',bold:'加粗',italic:'斜体',underline:'下划线',clear:'清除格式',ink:'文字颜色',fill:'高亮颜色',font:'讲稿字体',size:'讲稿字号',style:'段落样式',normal:'默认',fit:'适应窗口',zoom:'页面缩放',help:'写稿快捷键',open:'展开工具栏',hint:'直接写稿，或输入 / 插入内容',heading:'幻灯片标题',author:'讲者姓名',speak:'口语表达',dup:'词库中已有该词条。',bad:'请先填写词条。',intro:'开始写稿',pin:'修改幻灯片编号',scroll:'双击段落返回编辑',saved:'已下载纯文本',mode:'页面视图',back:'返回写稿',newcue:'动作说明',doc:'讲稿',moreTips:'用方向键选择，回车插入。',examples:'更多表达',return:'另起一段',force:'换行',exit:'退出通读或关闭菜单',addline:'在这里写稿',defaults:'重置',show:'浏览全部表达',less:'只看常用',manual:'手动',typing:'输入文字时会自动收起工具栏。'
  }}
 export function Btn({label,children,on,cls='',...rest}) {
  return <button type="button" className={'ms-btn cursor-interaction '+cls} title={label} aria-label={label} aria-pressed={on} {...rest}>{children}</button>

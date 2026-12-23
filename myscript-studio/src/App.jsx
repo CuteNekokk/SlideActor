@@ -23,9 +23,12 @@ function initial(native) {
  if(embedded){
    try{s=validateWorkspace(window.openai?.widgetState?.privateContent||JSON.parse(sessionStorage.getItem(oldKey)))}catch{}
  }
- if(s)return {desktop,slots:s.scripts.map((data,i)=>fresh(data,s.shelf?.entries[i])),slot:s.slot,library:s.library,locale:s.locale}
- const sample=fresh({cover:{author:'Alex',occasion:'Public Speaking'}},{page:embedded?'body':'cover'},true)
- return {desktop,slots:[sample],slot:0,library:defaults,locale:'en'}
+ const slots=s?.scripts.map((data,i)=>fresh(data,s.shelf?.entries[i]))??[]
+ const slot=s?.slot??0
+ // The editor stays mounted behind Home. Its blank state is not a draft.
+ const active=slots[slot]??fresh()
+ if(embedded&&!slots.length)slots.push(active)
+ return {desktop,slots,slot,active,library:s?.library??defaults,locale:s?.locale??'en'}
 }
 function fitBox(anchor,w,h,root,align='left'){
  const canvas=root.getBoundingClientRect()
@@ -119,7 +122,7 @@ export function App({native}){
  const [slot,setSlot]=useState(init.slot)
  const [library,setLibrary]=useState(init.library)
  const [locale,setLocale]=useState(init.locale)
- const [val,setVal]=useState(slots[slot].state)
+ const [val,setVal]=useState(init.active.state)
  const [nav,setNav]=useState({home:!!init.desktop,layout:init.desktop?.initial?.shelf?.layout||'covers',order:'modified'})
  const {home}=nav
  const [editCover,setEditCover]=useState(false)
@@ -148,7 +151,7 @@ export function App({native}){
  const last=useRef(null),sent=useRef(null)
  const root=()=>host.current
  const view=pm.current
- const script=slots[slot]
+ const script=slots[slot]??init.active
  const cover=!home&&!read&&script.page==='cover'
  const body=!home&&!read&&!cover
  const t=useMemo(()=>({...copy[locale],...storageCopy(locale,native)}),[locale,native])
@@ -272,7 +275,7 @@ export function App({native}){
  }
  function changeDoc(index,imported=null){
    const previous=slots.slice()
-   previous[slot]={...script,...capture()}
+   if(previous[slot])previous[slot]={...script,...capture()}
    const nextSlot=index===-1?previous.length:index
    if(index===-1)previous.push(init.desktop?createDraft(imported):fresh(imported||{}))
    const next=previous[nextSlot]
@@ -351,7 +354,7 @@ export function App({native}){
   }
  }
  useLayoutEffect(()=>{
-  const v=mount(editor.current,init.slots[init.slot].state,()=>callbacks.current)
+  const v=mount(editor.current,init.active.state,()=>callbacks.current)
   pm.current=v
   const measure=()=>{resize({w:host.current.clientWidth,h:host.current.clientHeight,toolbar:topbar.current.offsetHeight})}
   const watch=new ResizeObserver(measure)
@@ -435,15 +438,17 @@ export function App({native}){
   function restore(e) {
     const s=e.detail?.globals?.widgetState?.privateContent
     if(!s||!pm.current||composing.current)return
-    try{validateWorkspace(s)}catch{return}
     const raw=JSON.stringify(s)
     if(raw===sent.current||pm.current.hasFocus())return
+    let restored
+    try{restored=validateWorkspace(s)}catch{return}
     sent.current=raw
-    const incoming=s.scripts.map(d=>fresh(d))
-    const next=incoming[s.slot].state
+    const incoming=restored.scripts.map(d=>fresh(d))
+    if(!incoming.length)incoming.push(fresh())
+    const next=incoming[restored.slot].state
     dismiss()
     pm.current.updateState(next)
-    setVal(next);setSlots(incoming);setSlot(s.slot);setLocale(s.locale);setLibrary(s.library)
+    setVal(next);setSlots(incoming);setSlot(restored.slot);setLocale(restored.locale);setLibrary(restored.library)
   }
   window.addEventListener('openai:set_globals',restore)
   return ()=>window.removeEventListener('openai:set_globals',restore)
@@ -496,7 +501,16 @@ export function App({native}){
  function importLibrary(plan){
    const {workspace:from}=plan.incoming
    const incoming=plan.added.map(i=>fresh(from.scripts[i],from.shelf.entries[i]))
-   if(incoming.length)setSlots(old=>[...old,...incoming])
+   if(incoming.length){
+     if(!slots.length){
+       // Do not save the empty editor over the first imported manuscript.
+       const next=incoming[from.slot]
+       pm.current.updateState(next.state)
+       setSlot(from.slot)
+       setVal(next.state)
+     }
+     setSlots(old=>[...old,...incoming])
+   }
    setLibrary(plan.library)
    const rulesSaved=!plan.rules||writing.update(plan.settings)
    navigate({order:'modified'})

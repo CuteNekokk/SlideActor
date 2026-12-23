@@ -2,14 +2,12 @@ import {newState,collect} from './manuscript.js'
 
 // Only this device's real drafts belong on the shelf. Existing v1 manuscripts
 // have no edit dates, so keep their last active slot first among undated items.
-export function fresh(data={},meta={},isSample=false){
+export function fresh(data={},meta={}){
  const {modified=0,page='body'}=meta
- const state=newState(!isSample,data.doc,isSample?5:1,data.cursor)
- const example=isSample||(!modified&&data.title==='The Time We Lose'&&state.doc.eq(newState(false).doc))
+ const state=newState(true,data.doc,1,data.cursor)
  const cover={by:'written by',author:'',occasion:'',draft:'First Draft',date:'',...data.cover,...meta.cover}
  return {
-   title:data.title??(isSample?'The Time We Lose':''),cover,modified,page,
-   state,example,
+   title:data.title??'',cover,modified,page,state,
    style:data.style||{font:'Courier Prime',size:19},scroll:0
  }
 }

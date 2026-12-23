@@ -79,7 +79,8 @@ const schema = new Schema({
 })
 const line = (kind,value='',align=null)=>schema.nodes.line.create({kind,align},
   typeof value==='string'?(value?schema.text(value):null):value)
-export const seed = [
+// Retained only to recognize the exact demo document in previous libraries.
+const seed = [
   ['slide','Opening'],
   ['action','Hold up the phone with the screen facing away.'],
   ['speaker','Alex'],
@@ -191,7 +192,7 @@ export function decodeDocument(saved){
   doc.check()
   return doc
 }
-export function newState(blank=false, saved=null, startRow=13, cursor=null){
+export function newState(blank=true, saved=null, startRow=13, cursor=null){
   const doc=saved ? decodeDocument(saved) : schema.nodes.doc.create(null,(blank?[['slide',''],['dialogue','']]:seed).map(r=>line(...r)))
   const blocks=numbered(doc)
   const focus=blocks[blank?1:startRow]||blocks[blocks.length-1]

@@ -68,7 +68,9 @@ if(test&&process.env.GITHUB_ACTIONS==='true'){
   try{
     for(let i=0;i<160&&!fs.existsSync(file)&&child.exitCode===null;i++)await pause(250)
     const data=JSON.parse(fs.readFileSync(file,'utf8'))
-    if(data.format!=='SlideActor Library'||!data.workspace?.scripts?.length)throw Error('Initial native library missing')
+    const workspace=data.workspace
+    if(data.format!=='SlideActor Library'||!Array.isArray(workspace?.scripts)||workspace.scripts.length!==0||
+       workspace.slot!==0||workspace.shelf?.entries?.length!==0)throw Error('Expected an empty initial native library')
     console.log('App opened and created a temporary offline library.')
   }finally{if(child.exitCode===null)child.kill('SIGTERM')}
 }

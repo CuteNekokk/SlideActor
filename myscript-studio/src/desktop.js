@@ -1,4 +1,4 @@
-import {alignments,decodeDocument,families,sizes,types} from './manuscript.js'
+import {alignments,decodeDocument,families,sizes,types,newState} from './manuscript.js'
 
 export const localKey='ms.desktop.1'
 export const oldKey='ms.rehearsal.1'
@@ -64,9 +64,29 @@ function validateLibrary(list){
   }
   return list
 }
+// v1 did not store a sample ID. Match the original text, marks, formatting
+// and cover, never just a title. Reading a script can move its cursor/page.
+function originalDemo(script,entry){
+  if(script.title!=='The Time We Lose'||entry?.modified||
+    script.style.font!=='Courier Prime'||script.style.size!==19)return false
+  if(entry){
+    const {by,author,occasion,draft,date}=entry.cover
+    // Scripts upgraded from the editor before covers have empty credits.
+    if(by!=='written by'||draft!=='First Draft'||date!==''||
+       !((author==='Alex'&&occasion==='Public Speaking')||(author===''&&occasion==='')))return false
+  }
+  return decodeDocument(script.doc).eq(newState(false).doc)
+}
+function withoutDemo(s){
+  const keep=s.scripts.map((_,i)=>i).filter(i=>!originalDemo(s.scripts[i],s.shelf?.entries[i]))
+  if(keep.length===s.scripts.length)return s
+  const result={...s,slot:Math.max(0,keep.indexOf(s.slot)),scripts:keep.map(i=>s.scripts[i])}
+  if(s.shelf)result.shelf={...s.shelf,entries:keep.map(i=>s.shelf.entries[i])}
+  return result
+}
 export function validateWorkspace(s){
   check(s?.version===version && ['en','zh'].includes(s.locale) && Array.isArray(s.scripts))
-  check(Number.isInteger(s.slot) && s.slot>=0 && s.slot<s.scripts.length)
+  check(Number.isInteger(s.slot) && s.slot>=0 && s.slot<Math.max(1,s.scripts.length))
   s.scripts.forEach(script=>validateScript(script,true))
   if(s.shelf!==undefined){
     const {layout,entries}=s.shelf
@@ -77,7 +97,7 @@ export function validateWorkspace(s){
     }
   }
   validateLibrary(s.library)
-  return s
+  return withoutDemo(s)
 }
 function scriptData(script,state){
   return {title:script.title,style:script.style,doc:state.doc.toJSON()}

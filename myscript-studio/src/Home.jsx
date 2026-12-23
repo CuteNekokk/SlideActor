@@ -41,7 +41,7 @@ export function Home({t,locale,slots,active,nav,update,select,open,saved}){
        <Btn label={t.blank} cls="hm-new" onClick={()=>select(-1)}><Plus/>{t.blank}</Btn>
      </div>
    </div>
-   <div className="hm-controls">
+   {slots.length>0&&<div className="hm-controls">
     <Choose cls="hm-sort" label={t.sort} value={nav.order} change={order=>update({order})} values={[['modified',t.recent],['title',t.byName]]}>
      <ArrowDownWideNarrow/><span>{nav.order==='modified'?t.recent:t.byName}</span>
     </Choose>
@@ -58,13 +58,15 @@ export function Home({t,locale,slots,active,nav,update,select,open,saved}){
      <Btn label={t.covers} on={!list} onClick={()=>update({layout:'covers'})}><LayoutGrid/></Btn>
      <Btn label={t.list} on={list} onClick={()=>update({layout:'list'})}><List/></Btn>
     </div>
-   </div>
-   {!rows.length?<div className="hm-empty" role="status"><Search/><span>{t.noneFound}</span></div>:
+   </div>}
+   {!slots.length?<div className="hm-empty hm-first" role="status">
+    <FileText aria-hidden="true"/><strong>{t.emptyShelf}</strong><span>{t.firstScript}</span>
+   </div>:!rows.length?<div className="hm-empty" role="status"><Search/><span>{t.noneFound}</span></div>:
    <div className={list?'hm-list':'hm-grid'}>
     {list&&<div className="hm-heads"><span>{t.byName}</span><span>{t.byline}</span><span>{t.resumeAt}</span><span>{t.recent}</span></div>}
     {rows.map(({item,index,name})=>{
      const last=resumeLabel(item,t)
-     const date=item.modified?edited(item.modified,t,locale):item.example?t.sample:index===active?t.lastOpen:t.earlier
+     const date=item.modified?edited(item.modified,t,locale):index===active?t.lastOpen:t.earlier
      return <button type="button" key={index} aria-label={name} className="hm-entry cursor-interaction" onClick={()=>select(index)}>
       {list?<><span className="hm-rowname"><FileText/><strong>{name}</strong></span>
        <span className="hm-author">{item.cover.author||'—'}</span><span className="hm-pos">{last}</span>
@@ -74,7 +76,7 @@ export function Home({t,locale,slots,active,nav,update,select,open,saved}){
      </button>
     })}
    </div>}
-   {saved&&<p className="hm-storage-note">{t.shelfHint}</p>}
+   {saved&&slots.length>0&&<p className="hm-storage-note">{t.shelfHint}</p>}
   </div>
  </main>
 }
